@@ -1,0 +1,34 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  color: #0f172a;
+
+  
+  background:
+    radial-gradient(circle at top left,
+      #48bfe3 15%,
+      #4ea8de 25%,
+      rgba(78,168,222,0.35) 55%,
+      transparent 100%
+    ),
+    linear-gradient(135deg, #f8fbff, #eef6ff);
+}
+
+html {
+  font-size: 18px;
+}
+
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.25rem; }
+p  { font-size: 1rem; }
+
+#root {
+  min-height: 100vh;
+  background: transparent;
+}
+

@@ -1,0 +1,89 @@
+/* ---------- Global Page Styling ---------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------- Centered Card ---------- */
+.auth-container {
+  background: white;
+  width: 380px;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ---------- Page Title ---------- */
+.auth-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ---------- Inputs ---------- */
+.auth-input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.auth-input:focus {
+  border-color: #6a11cb;
+  box-shadow: 0 0 8px rgba(106, 17, 203, 0.3);
+}
+
+/* ---------- Submit Button ---------- */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #6a11cb;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  margin-top: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  background: #2575fc;
+}
+
+/* ---------- Dashboard ---------- */
+.dashboard-container {
+  background: white;
+  padding: 40px;
+  width: 600px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.dashboard-container h2 {
+  color: #6a11cb;
+  font-size: 28px;
+}
+
+.dashboard-container p {
+  font-size: 18px;
+  color: #444;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

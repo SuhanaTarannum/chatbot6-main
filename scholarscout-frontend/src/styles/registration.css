@@ -1,0 +1,160 @@
+/* =========================
+   PAGE BACKGROUND (MATCH ALL PAGES)
+========================= */
+.register-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+
+  /* soft blue corner glow theme */
+  background:
+    radial-gradient(circle at top left,
+      #48bfe3 0%,
+      rgba(72,191,227,0.25) 35%,
+      transparent 70%
+    ),
+    radial-gradient(circle at bottom right,
+      #4ea8de 0%,
+      rgba(78,168,222,0.25) 35%,
+      transparent 70%
+    ),
+    linear-gradient(135deg, #f8fbff, #eef6ff);
+}
+
+/* =========================
+   GLASS REGISTER CARD
+========================= */
+.register-box {
+  width: 380px;
+  padding: 40px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(78,168,222,0.25);
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(78,168,222,0.15);
+
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* =========================
+   TITLE
+========================= */
+.register-box h2 {
+  color: #0f172a;
+  font-size: 28px;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-bottom: 25px;
+  color: #475569;
+}
+
+/* =========================
+   INPUT GROUP
+========================= */
+.input-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+/* glass inputs */
+.input-group input {
+  width: 100%;
+  padding: 12px;
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(78,168,222,0.25);
+
+  font-size: 15px;
+  color: #0f172a;
+
+  transition: 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #48bfe3;
+  box-shadow: 0 0 12px rgba(72,191,227,0.3);
+  outline: none;
+}
+
+/* =========================
+   BUTTON (GLASS STYLE)
+========================= */
+.register-btn {
+  width: 100%;
+  padding: 12px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(78,168,222,0.25);
+
+  background: rgba(78,168,222,0.18);
+  backdrop-filter: blur(14px);
+
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.register-btn:hover {
+  transform: translateY(-2px);
+  background: rgba(78,168,222,0.28);
+  box-shadow: 0 10px 20px rgba(72,191,227,0.2);
+}
+
+/* =========================
+   LOGIN LINK
+========================= */
+.login-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.login-text a {
+  color: #4ea8de;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,116 @@
+.predictor-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+
+  /* 🔥 SAME GLASS BACKGROUND AS LOGIN */
+  background:
+    radial-gradient(circle at top left,
+      #48bfe3 0%,
+      rgba(72,191,227,0.25) 35%,
+      transparent 70%
+    ),
+    radial-gradient(circle at bottom right,
+      #4ea8de 0%,
+      rgba(78,168,222,0.25) 35%,
+      transparent 70%
+    ),
+    linear-gradient(135deg, #f8fbff, #eef6ff);
+}
+
+/* FORM BOX (GLASS) */
+.predictor-form {
+  width: 420px;
+  padding: 30px;
+
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(78,168,222,0.25);
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(78,168,222,0.15);
+}
+
+/* TITLE */
+.predictor-form h2 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+/* LABEL */
+.predictor-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* INPUTS */
+.predictor-form input,
+.predictor-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+
+  border-radius: 12px;
+
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(78,168,222,0.25);
+  color: #0f172a;
+}
+
+/* BUTTON */
+.predictor-form button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(78,168,222,0.25);
+
+  background: rgba(78,168,222,0.18);
+  color: #0f172a;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.predictor-form button:hover {
+  transform: translateY(-2px);
+  background: rgba(78,168,222,0.28);
+}
+
+/* ERROR */
+.error {
+  color: red;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.back-btn-container {
+  margin-bottom: 15px;
+}
+
+.back-btn {
+  background: #6a0dad;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #4b0082;
+}

@@ -1,0 +1,1421 @@
+Closing_Rank,Category,College_Name,Branch_Name,Gender,Year
+8479,BC-D,CBIT Hyderabad,AIML,Male,2022
+4113,BC-E,CBIT Hyderabad,AIML,Female,2022
+16754,BC-E,CBIT Hyderabad,AIML,Male,2022
+41945,OC,CBIT Hyderabad,AIML,Female,2022
+34835,SC,CBIT Hyderabad,AIML,Female,2022
+28599,BC-B,CBIT Hyderabad,AIML,Male,2023
+54596,BC-B,CBIT Hyderabad,AIML,Male,2023
+57460,BC-B,CBIT Hyderabad,AIML,Male,2023
+49444,BC-C,CBIT Hyderabad,AIML,Male,2023
+10259,BC-D,CBIT Hyderabad,AIML,Male,2023
+24905,BC-E,CBIT Hyderabad,AIML,Male,2023
+24178,OC,CBIT Hyderabad,AIML,Female,2023
+27049,SC,CBIT Hyderabad,AIML,Male,2023
+30251,SC,CBIT Hyderabad,AIML,Female,2023
+29080,BC-A,CBIT Hyderabad,AIML,Male,2024
+47270,BC-A,CBIT Hyderabad,AIML,Male,2024
+2206,BC-E,CBIT Hyderabad,AIML,Female,2024
+4022,OC,CBIT Hyderabad,AIML,Female,2024
+49564,OC,CBIT Hyderabad,AIML,Male,2024
+38611,BC-A,CBIT Hyderabad,AIML,Female,2025
+50473,BC-E,CBIT Hyderabad,AIML,Male,2025
+21540,EWS,CBIT Hyderabad,AIML,Female,2025
+23664,EWS,CBIT Hyderabad,AIML,Male,2025
+5076,OC,CBIT Hyderabad,AIML,Male,2025
+29590,SC,CBIT Hyderabad,AIML,Female,2025
+36473,BC-B,CBIT Hyderabad,CIVIL,Male,2022
+44469,BC-B,CBIT Hyderabad,CIVIL,Male,2022
+21466,BC-D,CBIT Hyderabad,CIVIL,Female,2022
+16957,BC-E,CBIT Hyderabad,CIVIL,Male,2022
+31016,OC,CBIT Hyderabad,CIVIL,Male,2022
+58624,ST,CBIT Hyderabad,CIVIL,Female,2022
+52984,BC-A,CBIT Hyderabad,CIVIL,Female,2023
+24229,BC-C,CBIT Hyderabad,CIVIL,Male,2023
+58398,BC-C,CBIT Hyderabad,CIVIL,Female,2023
+3280,BC-D,CBIT Hyderabad,CIVIL,Female,2023
+23152,BC-D,CBIT Hyderabad,CIVIL,Male,2023
+18671,BC-E,CBIT Hyderabad,CIVIL,Female,2023
+32765,EWS,CBIT Hyderabad,CIVIL,Male,2023
+27939,OC,CBIT Hyderabad,CIVIL,Female,2023
+1288,ST,CBIT Hyderabad,CIVIL,Male,2023
+30335,BC-A,CBIT Hyderabad,CIVIL,Male,2024
+52320,BC-A,CBIT Hyderabad,CIVIL,Male,2024
+22237,BC-B,CBIT Hyderabad,CIVIL,Female,2024
+51025,SC,CBIT Hyderabad,CIVIL,Female,2024
+55367,SC,CBIT Hyderabad,CIVIL,Female,2024
+56445,SC,CBIT Hyderabad,CIVIL,Male,2024
+5231,BC-A,CBIT Hyderabad,CIVIL,Male,2025
+55488,BC-D,CBIT Hyderabad,CIVIL,Male,2025
+41799,BC-E,CBIT Hyderabad,CIVIL,Male,2025
+52408,BC-E,CBIT Hyderabad,CIVIL,Male,2025
+58969,EWS,CBIT Hyderabad,CIVIL,Female,2025
+54734,SC,CBIT Hyderabad,CIVIL,Female,2025
+5577,BC-A,CBIT Hyderabad,CSE,Male,2022
+35548,BC-D,CBIT Hyderabad,CSE,Male,2022
+35809,EWS,CBIT Hyderabad,CSE,Male,2022
+52447,OC,CBIT Hyderabad,CSE,Male,2022
+35157,SC,CBIT Hyderabad,CSE,Female,2022
+48178,ST,CBIT Hyderabad,CSE,Male,2022
+2670,BC-B,CBIT Hyderabad,CSE,Male,2023
+21558,BC-C,CBIT Hyderabad,CSE,Male,2023
+37973,BC-C,CBIT Hyderabad,CSE,Female,2023
+50388,BC-C,CBIT Hyderabad,CSE,Male,2023
+8290,OC,CBIT Hyderabad,CSE,Male,2023
+11334,SC,CBIT Hyderabad,CSE,Female,2023
+16796,BC-A,CBIT Hyderabad,CSE,Male,2024
+21997,BC-B,CBIT Hyderabad,CSE,Male,2024
+39771,OC,CBIT Hyderabad,CSE,Male,2024
+3843,SC,CBIT Hyderabad,CSE,Female,2024
+45292,SC,CBIT Hyderabad,CSE,Male,2024
+53966,ST,CBIT Hyderabad,CSE,Male,2024
+4444,OC,CBIT Hyderabad,CSE,Female,2025
+46063,OC,CBIT Hyderabad,CSE,Female,2025
+18160,SC,CBIT Hyderabad,CSE,Female,2025
+24331,SC,CBIT Hyderabad,CSE,Male,2025
+42649,SC,CBIT Hyderabad,CSE,Female,2025
+43311,ST,CBIT Hyderabad,CSE,Male,2025
+47348,BC-A,CBIT Hyderabad,CSM,Male,2022
+48537,BC-A,CBIT Hyderabad,CSM,Male,2022
+53380,BC-B,CBIT Hyderabad,CSM,Female,2022
+21988,BC-D,CBIT Hyderabad,CSM,Male,2022
+48135,BC-D,CBIT Hyderabad,CSM,Female,2022
+23938,BC-C,CBIT Hyderabad,CSM,Male,2023
+51656,BC-C,CBIT Hyderabad,CSM,Male,2023
+25696,SC,CBIT Hyderabad,CSM,Female,2023
+50272,SC,CBIT Hyderabad,CSM,Female,2023
+25318,ST,CBIT Hyderabad,CSM,Male,2023
+5767,BC-B,CBIT Hyderabad,CSM,Female,2024
+25176,BC-B,CBIT Hyderabad,CSM,Female,2024
+45629,BC-C,CBIT Hyderabad,CSM,Female,2024
+6301,BC-E,CBIT Hyderabad,CSM,Male,2024
+12010,OC,CBIT Hyderabad,CSM,Male,2024
+54878,OC,CBIT Hyderabad,CSM,Male,2024
+12698,ST,CBIT Hyderabad,CSM,Female,2024
+43998,ST,CBIT Hyderabad,CSM,Female,2024
+4699,BC-C,CBIT Hyderabad,CSM,Male,2025
+11992,EWS,CBIT Hyderabad,CSM,Male,2025
+23946,OC,CBIT Hyderabad,CSM,Female,2025
+28088,SC,CBIT Hyderabad,CSM,Male,2025
+29816,ST,CBIT Hyderabad,CSM,Male,2025
+33384,BC-C,CBIT Hyderabad,ECE,Male,2022
+31833,BC-E,CBIT Hyderabad,ECE,Female,2022
+45174,BC-E,CBIT Hyderabad,ECE,Male,2022
+34231,EWS,CBIT Hyderabad,ECE,Male,2022
+13837,OC,CBIT Hyderabad,ECE,Male,2022
+34044,OC,CBIT Hyderabad,ECE,Female,2022
+52029,OC,CBIT Hyderabad,ECE,Male,2022
+42693,BC-A,CBIT Hyderabad,ECE,Female,2023
+31811,BC-C,CBIT Hyderabad,ECE,Male,2023
+38101,BC-C,CBIT Hyderabad,ECE,Female,2023
+56937,EWS,CBIT Hyderabad,ECE,Female,2023
+24423,SC,CBIT Hyderabad,ECE,Male,2023
+53248,SC,CBIT Hyderabad,ECE,Female,2023
+56056,SC,CBIT Hyderabad,ECE,Male,2023
+20775,ST,CBIT Hyderabad,ECE,Male,2023
+13473,BC-A,CBIT Hyderabad,ECE,Female,2024
+34595,BC-B,CBIT Hyderabad,ECE,Male,2024
+39941,BC-B,CBIT Hyderabad,ECE,Female,2024
+7240,BC-C,CBIT Hyderabad,ECE,Male,2024
+50274,BC-C,CBIT Hyderabad,ECE,Female,2024
+57247,BC-D,CBIT Hyderabad,ECE,Male,2024
+20759,EWS,CBIT Hyderabad,ECE,Female,2024
+43921,BC-B,CBIT Hyderabad,ECE,Male,2025
+25310,BC-D,CBIT Hyderabad,ECE,Male,2025
+22026,BC-E,CBIT Hyderabad,ECE,Female,2025
+39406,BC-E,CBIT Hyderabad,ECE,Female,2025
+51773,EWS,CBIT Hyderabad,ECE,Male,2025
+22720,OC,CBIT Hyderabad,ECE,Female,2025
+16583,ST,CBIT Hyderabad,ECE,Female,2025
+12552,BC-E,CBIT Hyderabad,EEE,Male,2022
+29656,BC-E,CBIT Hyderabad,EEE,Male,2022
+37328,SC,CBIT Hyderabad,EEE,Female,2022
+21075,ST,CBIT Hyderabad,EEE,Male,2022
+33183,ST,CBIT Hyderabad,EEE,Male,2022
+28438,BC-C,CBIT Hyderabad,EEE,Female,2023
+9927,BC-D,CBIT Hyderabad,EEE,Male,2023
+12577,BC-D,CBIT Hyderabad,EEE,Female,2023
+40508,BC-D,CBIT Hyderabad,EEE,Male,2023
+38911,EWS,CBIT Hyderabad,EEE,Female,2023
+12887,SC,CBIT Hyderabad,EEE,Male,2023
+35643,ST,CBIT Hyderabad,EEE,Female,2023
+13764,BC-A,CBIT Hyderabad,EEE,Male,2024
+28849,BC-A,CBIT Hyderabad,EEE,Female,2024
+56514,BC-D,CBIT Hyderabad,EEE,Female,2024
+39810,EWS,CBIT Hyderabad,EEE,Female,2024
+31180,SC,CBIT Hyderabad,EEE,Female,2024
+40803,SC,CBIT Hyderabad,EEE,Female,2024
+4718,BC-C,CBIT Hyderabad,EEE,Male,2025
+33731,BC-C,CBIT Hyderabad,EEE,Female,2025
+11927,OC,CBIT Hyderabad,EEE,Male,2025
+20723,SC,CBIT Hyderabad,EEE,Female,2025
+28285,ST,CBIT Hyderabad,EEE,Male,2025
+32657,ST,CBIT Hyderabad,EEE,Male,2025
+59974,BC-B,CBIT Hyderabad,IT,Male,2022
+51421,BC-D,CBIT Hyderabad,IT,Male,2022
+18817,OC,CBIT Hyderabad,IT,Male,2022
+17131,SC,CBIT Hyderabad,IT,Male,2022
+57579,SC,CBIT Hyderabad,IT,Male,2022
+12429,BC-A,CBIT Hyderabad,IT,Male,2023
+16635,BC-A,CBIT Hyderabad,IT,Male,2023
+50471,BC-A,CBIT Hyderabad,IT,Male,2023
+59721,BC-B,CBIT Hyderabad,IT,Male,2023
+57031,OC,CBIT Hyderabad,IT,Male,2023
+6003,ST,CBIT Hyderabad,IT,Male,2023
+9136,BC-B,CBIT Hyderabad,IT,Male,2024
+41705,BC-D,CBIT Hyderabad,IT,Female,2024
+14135,BC-E,CBIT Hyderabad,IT,Male,2024
+52232,OC,CBIT Hyderabad,IT,Female,2024
+19755,SC,CBIT Hyderabad,IT,Female,2024
+44045,SC,CBIT Hyderabad,IT,Male,2024
+48990,SC,CBIT Hyderabad,IT,Male,2024
+42881,BC-A,CBIT Hyderabad,IT,Female,2025
+27094,BC-E,CBIT Hyderabad,IT,Male,2025
+6802,EWS,CBIT Hyderabad,IT,Female,2025
+26302,EWS,CBIT Hyderabad,IT,Male,2025
+46890,OC,CBIT Hyderabad,IT,Male,2025
+17671,ST,CBIT Hyderabad,IT,Female,2025
+27775,BC-B,CBIT Hyderabad,MECH,Female,2022
+42321,BC-B,CBIT Hyderabad,MECH,Male,2022
+34292,BC-D,CBIT Hyderabad,MECH,Female,2022
+37547,BC-E,CBIT Hyderabad,MECH,Male,2022
+23770,SC,CBIT Hyderabad,MECH,Female,2022
+45098,SC,CBIT Hyderabad,MECH,Male,2022
+58149,ST,CBIT Hyderabad,MECH,Female,2022
+36495,BC-A,CBIT Hyderabad,MECH,Female,2023
+6294,BC-B,CBIT Hyderabad,MECH,Male,2023
+17686,BC-B,CBIT Hyderabad,MECH,Female,2023
+20497,BC-B,CBIT Hyderabad,MECH,Male,2023
+53785,BC-D,CBIT Hyderabad,MECH,Male,2023
+4057,ST,CBIT Hyderabad,MECH,Male,2023
+27905,BC-A,CBIT Hyderabad,MECH,Female,2024
+33969,BC-A,CBIT Hyderabad,MECH,Male,2024
+43814,BC-A,CBIT Hyderabad,MECH,Female,2024
+42524,EWS,CBIT Hyderabad,MECH,Female,2024
+17304,OC,CBIT Hyderabad,MECH,Female,2024
+56671,SC,CBIT Hyderabad,MECH,Male,2024
+19293,BC-A,CBIT Hyderabad,MECH,Female,2025
+2192,BC-B,CBIT Hyderabad,MECH,Male,2025
+53027,EWS,CBIT Hyderabad,MECH,Male,2025
+57063,OC,CBIT Hyderabad,MECH,Female,2025
+9851,SC,CBIT Hyderabad,MECH,Male,2025
+20597,BC-A,CMRCET Hyderabad,AIML,Male,2022
+7964,BC-C,CMRCET Hyderabad,AIML,Female,2022
+39390,BC-E,CMRCET Hyderabad,AIML,Female,2022
+42057,BC-E,CMRCET Hyderabad,AIML,Male,2022
+32016,EWS,CMRCET Hyderabad,AIML,Male,2022
+45918,OC,CMRCET Hyderabad,AIML,Male,2022
+11432,SC,CMRCET Hyderabad,AIML,Male,2022
+30416,BC-A,CMRCET Hyderabad,AIML,Female,2023
+13926,BC-B,CMRCET Hyderabad,AIML,Female,2023
+18414,BC-C,CMRCET Hyderabad,AIML,Male,2023
+5666,SC,CMRCET Hyderabad,AIML,Male,2023
+32661,ST,CMRCET Hyderabad,AIML,Male,2023
+19505,BC-A,CMRCET Hyderabad,AIML,Male,2024
+22205,BC-A,CMRCET Hyderabad,AIML,Female,2024
+48811,BC-A,CMRCET Hyderabad,AIML,Female,2024
+41596,EWS,CMRCET Hyderabad,AIML,Female,2024
+38955,SC,CMRCET Hyderabad,AIML,Male,2024
+1380,BC-C,CMRCET Hyderabad,AIML,Female,2025
+37118,BC-C,CMRCET Hyderabad,AIML,Female,2025
+16191,BC-D,CMRCET Hyderabad,AIML,Female,2025
+22197,SC,CMRCET Hyderabad,AIML,Male,2025
+27284,SC,CMRCET Hyderabad,AIML,Female,2025
+13760,ST,CMRCET Hyderabad,AIML,Female,2025
+32021,ST,CMRCET Hyderabad,AIML,Male,2025
+9209,BC-A,CMRCET Hyderabad,CIVIL,Female,2022
+23028,BC-C,CMRCET Hyderabad,CIVIL,Male,2022
+28398,BC-D,CMRCET Hyderabad,CIVIL,Female,2022
+44372,BC-D,CMRCET Hyderabad,CIVIL,Male,2022
+6748,BC-E,CMRCET Hyderabad,CIVIL,Male,2022
+24954,SC,CMRCET Hyderabad,CIVIL,Male,2022
+59840,ST,CMRCET Hyderabad,CIVIL,Male,2022
+44599,BC-C,CMRCET Hyderabad,CIVIL,Male,2023
+47992,BC-E,CMRCET Hyderabad,CIVIL,Male,2023
+18179,OC,CMRCET Hyderabad,CIVIL,Female,2023
+34165,OC,CMRCET Hyderabad,CIVIL,Female,2023
+54421,OC,CMRCET Hyderabad,CIVIL,Male,2023
+33355,SC,CMRCET Hyderabad,CIVIL,Female,2023
+53462,ST,CMRCET Hyderabad,CIVIL,Female,2023
+23494,BC-A,CMRCET Hyderabad,CIVIL,Male,2024
+34798,BC-A,CMRCET Hyderabad,CIVIL,Female,2024
+35128,BC-A,CMRCET Hyderabad,CIVIL,Female,2024
+38176,BC-B,CMRCET Hyderabad,CIVIL,Female,2024
+56123,BC-E,CMRCET Hyderabad,CIVIL,Female,2024
+49842,SC,CMRCET Hyderabad,CIVIL,Female,2024
+13836,BC-A,CMRCET Hyderabad,CIVIL,Male,2025
+16982,BC-A,CMRCET Hyderabad,CIVIL,Female,2025
+13379,BC-B,CMRCET Hyderabad,CIVIL,Female,2025
+15604,BC-B,CMRCET Hyderabad,CIVIL,Female,2025
+30644,BC-C,CMRCET Hyderabad,CIVIL,Female,2025
+45801,BC-D,CMRCET Hyderabad,CIVIL,Female,2025
+8258,BC-E,CMRCET Hyderabad,CIVIL,Male,2025
+4052,EWS,CMRCET Hyderabad,CIVIL,Female,2025
+6972,OC,CMRCET Hyderabad,CIVIL,Male,2025
+58655,OC,CMRCET Hyderabad,CIVIL,Female,2025
+1603,BC-A,CMRCET Hyderabad,CSE,Male,2022
+10025,BC-C,CMRCET Hyderabad,CSE,Male,2022
+25437,EWS,CMRCET Hyderabad,CSE,Female,2022
+40201,EWS,CMRCET Hyderabad,CSE,Male,2022
+17849,OC,CMRCET Hyderabad,CSE,Male,2022
+29328,BC-A,CMRCET Hyderabad,CSE,Female,2023
+4224,BC-B,CMRCET Hyderabad,CSE,Female,2023
+46666,BC-D,CMRCET Hyderabad,CSE,Male,2023
+33960,BC-E,CMRCET Hyderabad,CSE,Female,2023
+44057,OC,CMRCET Hyderabad,CSE,Female,2023
+46930,ST,CMRCET Hyderabad,CSE,Female,2023
+54619,BC-C,CMRCET Hyderabad,CSE,Male,2024
+28676,BC-D,CMRCET Hyderabad,CSE,Male,2024
+51944,OC,CMRCET Hyderabad,CSE,Male,2024
+2372,SC,CMRCET Hyderabad,CSE,Male,2024
+32919,SC,CMRCET Hyderabad,CSE,Male,2024
+46486,ST,CMRCET Hyderabad,CSE,Female,2024
+19105,BC-C,CMRCET Hyderabad,CSE,Male,2025
+43512,BC-D,CMRCET Hyderabad,CSE,Male,2025
+5318,EWS,CMRCET Hyderabad,CSE,Female,2025
+18593,EWS,CMRCET Hyderabad,CSE,Female,2025
+47456,EWS,CMRCET Hyderabad,CSE,Male,2025
+16987,OC,CMRCET Hyderabad,CSE,Male,2025
+24284,BC-A,CMRCET Hyderabad,CSM,Female,2022
+57057,BC-A,CMRCET Hyderabad,CSM,Male,2022
+3971,BC-C,CMRCET Hyderabad,CSM,Female,2022
+28673,BC-C,CMRCET Hyderabad,CSM,Male,2022
+57054,BC-D,CMRCET Hyderabad,CSM,Female,2022
+28102,BC-E,CMRCET Hyderabad,CSM,Female,2022
+37445,BC-E,CMRCET Hyderabad,CSM,Female,2022
+55758,BC-E,CMRCET Hyderabad,CSM,Male,2022
+36781,BC-C,CMRCET Hyderabad,CSM,Male,2023
+7340,BC-D,CMRCET Hyderabad,CSM,Male,2023
+33461,BC-E,CMRCET Hyderabad,CSM,Male,2023
+36335,EWS,CMRCET Hyderabad,CSM,Female,2023
+4379,SC,CMRCET Hyderabad,CSM,Male,2023
+46323,ST,CMRCET Hyderabad,CSM,Male,2023
+33535,BC-A,CMRCET Hyderabad,CSM,Male,2024
+10956,BC-C,CMRCET Hyderabad,CSM,Female,2024
+16510,BC-D,CMRCET Hyderabad,CSM,Male,2024
+6662,EWS,CMRCET Hyderabad,CSM,Male,2024
+32045,OC,CMRCET Hyderabad,CSM,Male,2024
+36808,OC,CMRCET Hyderabad,CSM,Female,2024
+43262,ST,CMRCET Hyderabad,CSM,Male,2024
+52423,BC-A,CMRCET Hyderabad,CSM,Female,2025
+8315,BC-B,CMRCET Hyderabad,CSM,Male,2025
+59926,BC-C,CMRCET Hyderabad,CSM,Male,2025
+35315,EWS,CMRCET Hyderabad,CSM,Female,2025
+3082,OC,CMRCET Hyderabad,CSM,Female,2025
+25337,OC,CMRCET Hyderabad,CSM,Male,2025
+9646,BC-A,CMRCET Hyderabad,ECE,Female,2022
+17684,BC-A,CMRCET Hyderabad,ECE,Male,2022
+4830,BC-C,CMRCET Hyderabad,ECE,Male,2022
+36546,BC-C,CMRCET Hyderabad,ECE,Female,2022
+22816,BC-D,CMRCET Hyderabad,ECE,Male,2022
+10391,SC,CMRCET Hyderabad,ECE,Female,2022
+22756,SC,CMRCET Hyderabad,ECE,Female,2022
+13945,BC-A,CMRCET Hyderabad,ECE,Female,2023
+44133,BC-B,CMRCET Hyderabad,ECE,Male,2023
+48960,BC-B,CMRCET Hyderabad,ECE,Female,2023
+14914,BC-C,CMRCET Hyderabad,ECE,Male,2023
+35631,BC-C,CMRCET Hyderabad,ECE,Male,2023
+6999,BC-E,CMRCET Hyderabad,ECE,Female,2023
+24651,ST,CMRCET Hyderabad,ECE,Female,2023
+14049,BC-A,CMRCET Hyderabad,ECE,Female,2024
+58478,BC-A,CMRCET Hyderabad,ECE,Male,2024
+31124,BC-B,CMRCET Hyderabad,ECE,Female,2024
+32751,EWS,CMRCET Hyderabad,ECE,Female,2024
+13372,SC,CMRCET Hyderabad,ECE,Male,2024
+16124,BC-A,CMRCET Hyderabad,ECE,Female,2025
+25495,BC-A,CMRCET Hyderabad,ECE,Male,2025
+17160,BC-D,CMRCET Hyderabad,ECE,Female,2025
+19076,BC-D,CMRCET Hyderabad,ECE,Female,2025
+21798,BC-D,CMRCET Hyderabad,ECE,Male,2025
+18623,OC,CMRCET Hyderabad,ECE,Male,2025
+11893,ST,CMRCET Hyderabad,ECE,Male,2025
+49640,BC-B,CMRCET Hyderabad,EEE,Male,2022
+21782,BC-C,CMRCET Hyderabad,EEE,Male,2022
+36685,BC-C,CMRCET Hyderabad,EEE,Female,2022
+49227,BC-C,CMRCET Hyderabad,EEE,Male,2022
+13930,BC-D,CMRCET Hyderabad,EEE,Male,2022
+23038,ST,CMRCET Hyderabad,EEE,Female,2022
+10715,BC-C,CMRCET Hyderabad,EEE,Female,2023
+30809,BC-E,CMRCET Hyderabad,EEE,Male,2023
+31560,BC-E,CMRCET Hyderabad,EEE,Female,2023
+8372,EWS,CMRCET Hyderabad,EEE,Female,2023
+46518,OC,CMRCET Hyderabad,EEE,Male,2023
+28270,ST,CMRCET Hyderabad,EEE,Male,2023
+37357,BC-A,CMRCET Hyderabad,EEE,Female,2024
+4583,BC-B,CMRCET Hyderabad,EEE,Male,2024
+7626,BC-B,CMRCET Hyderabad,EEE,Female,2024
+58383,BC-C,CMRCET Hyderabad,EEE,Female,2024
+6207,EWS,CMRCET Hyderabad,EEE,Male,2024
+25062,SC,CMRCET Hyderabad,EEE,Female,2024
+38117,ST,CMRCET Hyderabad,EEE,Female,2024
+11887,BC-D,CMRCET Hyderabad,EEE,Female,2025
+44032,OC,CMRCET Hyderabad,EEE,Female,2025
+54486,OC,CMRCET Hyderabad,EEE,Male,2025
+49169,SC,CMRCET Hyderabad,EEE,Female,2025
+16438,ST,CMRCET Hyderabad,EEE,Male,2025
+58282,ST,CMRCET Hyderabad,EEE,Female,2025
+3720,BC-B,CMRCET Hyderabad,IT,Male,2022
+27273,BC-C,CMRCET Hyderabad,IT,Female,2022
+32661,BC-C,CMRCET Hyderabad,IT,Female,2022
+54585,BC-D,CMRCET Hyderabad,IT,Male,2022
+49071,BC-E,CMRCET Hyderabad,IT,Male,2022
+39383,EWS,CMRCET Hyderabad,IT,Male,2022
+10630,OC,CMRCET Hyderabad,IT,Female,2022
+59380,OC,CMRCET Hyderabad,IT,Female,2022
+34537,BC-A,CMRCET Hyderabad,IT,Female,2023
+8554,BC-B,CMRCET Hyderabad,IT,Female,2023
+10990,BC-D,CMRCET Hyderabad,IT,Male,2023
+23914,BC-D,CMRCET Hyderabad,IT,Male,2023
+26358,OC,CMRCET Hyderabad,IT,Male,2023
+16072,SC,CMRCET Hyderabad,IT,Male,2023
+19720,ST,CMRCET Hyderabad,IT,Male,2023
+13706,BC-A,CMRCET Hyderabad,IT,Male,2024
+15461,BC-B,CMRCET Hyderabad,IT,Female,2024
+7050,BC-C,CMRCET Hyderabad,IT,Female,2024
+14838,BC-C,CMRCET Hyderabad,IT,Male,2024
+29232,BC-E,CMRCET Hyderabad,IT,Female,2024
+28034,ST,CMRCET Hyderabad,IT,Female,2024
+53971,BC-A,CMRCET Hyderabad,IT,Male,2025
+57853,BC-A,CMRCET Hyderabad,IT,Male,2025
+6616,BC-B,CMRCET Hyderabad,IT,Female,2025
+44261,BC-B,CMRCET Hyderabad,IT,Male,2025
+30777,BC-C,CMRCET Hyderabad,IT,Female,2025
+48130,BC-E,CMRCET Hyderabad,IT,Male,2025
+7919,OC,CMRCET Hyderabad,IT,Female,2025
+7634,SC,CMRCET Hyderabad,IT,Male,2025
+18928,ST,CMRCET Hyderabad,IT,Female,2025
+6704,BC-E,CMRCET Hyderabad,MECH,Male,2022
+18671,BC-E,CMRCET Hyderabad,MECH,Female,2022
+46667,BC-E,CMRCET Hyderabad,MECH,Male,2022
+5794,OC,CMRCET Hyderabad,MECH,Male,2022
+12932,SC,CMRCET Hyderabad,MECH,Male,2022
+26263,BC-A,CMRCET Hyderabad,MECH,Female,2023
+55898,BC-A,CMRCET Hyderabad,MECH,Female,2023
+36435,BC-B,CMRCET Hyderabad,MECH,Female,2023
+9920,BC-E,CMRCET Hyderabad,MECH,Male,2023
+25566,BC-E,CMRCET Hyderabad,MECH,Male,2023
+4694,ST,CMRCET Hyderabad,MECH,Female,2023
+50725,ST,CMRCET Hyderabad,MECH,Female,2023
+55992,BC-A,CMRCET Hyderabad,MECH,Female,2024
+26224,BC-B,CMRCET Hyderabad,MECH,Male,2024
+14366,BC-D,CMRCET Hyderabad,MECH,Male,2024
+27974,ST,CMRCET Hyderabad,MECH,Female,2024
+30811,ST,CMRCET Hyderabad,MECH,Male,2024
+4386,BC-B,CMRCET Hyderabad,MECH,Male,2025
+46453,BC-B,CMRCET Hyderabad,MECH,Female,2025
+20768,BC-C,CMRCET Hyderabad,MECH,Female,2025
+25067,BC-E,CMRCET Hyderabad,MECH,Male,2025
+39192,EWS,CMRCET Hyderabad,MECH,Male,2025
+27316,SC,CMRCET Hyderabad,MECH,Female,2025
+21997,BC-A,CVR College of Engineering,AIML,Male,2022
+55052,BC-C,CVR College of Engineering,AIML,Male,2022
+23608,BC-E,CVR College of Engineering,AIML,Male,2022
+52171,EWS,CVR College of Engineering,AIML,Male,2022
+17140,OC,CVR College of Engineering,AIML,Female,2022
+50652,ST,CVR College of Engineering,AIML,Male,2022
+3083,BC-A,CVR College of Engineering,AIML,Male,2023
+13981,BC-A,CVR College of Engineering,AIML,Male,2023
+35547,BC-A,CVR College of Engineering,AIML,Male,2023
+19989,EWS,CVR College of Engineering,AIML,Female,2023
+50364,EWS,CVR College of Engineering,AIML,Male,2023
+4912,OC,CVR College of Engineering,AIML,Female,2023
+8624,ST,CVR College of Engineering,AIML,Male,2023
+15852,ST,CVR College of Engineering,AIML,Female,2023
+54429,BC-A,CVR College of Engineering,AIML,Female,2024
+33902,BC-B,CVR College of Engineering,AIML,Female,2024
+53964,BC-B,CVR College of Engineering,AIML,Female,2024
+21114,BC-D,CVR College of Engineering,AIML,Female,2024
+28796,BC-E,CVR College of Engineering,AIML,Female,2024
+43835,EWS,CVR College of Engineering,AIML,Female,2024
+54449,EWS,CVR College of Engineering,AIML,Female,2024
+52452,BC-D,CVR College of Engineering,AIML,Female,2025
+7169,BC-E,CVR College of Engineering,AIML,Female,2025
+16977,EWS,CVR College of Engineering,AIML,Female,2025
+12056,OC,CVR College of Engineering,AIML,Male,2025
+27959,OC,CVR College of Engineering,AIML,Female,2025
+23953,ST,CVR College of Engineering,AIML,Male,2025
+40775,ST,CVR College of Engineering,AIML,Male,2025
+24423,BC-B,CVR College of Engineering,CIVIL,Female,2022
+45281,BC-B,CVR College of Engineering,CIVIL,Female,2022
+33400,BC-D,CVR College of Engineering,CIVIL,Female,2022
+57986,BC-D,CVR College of Engineering,CIVIL,Female,2022
+17534,EWS,CVR College of Engineering,CIVIL,Male,2022
+24616,SC,CVR College of Engineering,CIVIL,Female,2022
+2238,ST,CVR College of Engineering,CIVIL,Female,2022
+20404,BC-A,CVR College of Engineering,CIVIL,Male,2023
+50685,BC-A,CVR College of Engineering,CIVIL,Male,2023
+37099,BC-C,CVR College of Engineering,CIVIL,Female,2023
+8130,EWS,CVR College of Engineering,CIVIL,Male,2023
+7008,SC,CVR College of Engineering,CIVIL,Male,2023
+38088,ST,CVR College of Engineering,CIVIL,Female,2023
+42494,ST,CVR College of Engineering,CIVIL,Male,2023
+1581,BC-A,CVR College of Engineering,CIVIL,Female,2024
+33331,BC-A,CVR College of Engineering,CIVIL,Female,2024
+12002,BC-B,CVR College of Engineering,CIVIL,Male,2024
+46387,BC-B,CVR College of Engineering,CIVIL,Male,2024
+43521,BC-D,CVR College of Engineering,CIVIL,Male,2024
+18847,SC,CVR College of Engineering,CIVIL,Female,2024
+44581,BC-A,CVR College of Engineering,CIVIL,Female,2025
+51284,BC-B,CVR College of Engineering,CIVIL,Female,2025
+7709,BC-C,CVR College of Engineering,CIVIL,Male,2025
+42093,EWS,CVR College of Engineering,CIVIL,Male,2025
+11132,SC,CVR College of Engineering,CIVIL,Male,2025
+3189,BC-A,CVR College of Engineering,CSE,Male,2022
+5354,BC-B,CVR College of Engineering,CSE,Male,2022
+4279,BC-C,CVR College of Engineering,CSE,Male,2022
+25086,BC-D,CVR College of Engineering,CSE,Male,2022
+40441,BC-E,CVR College of Engineering,CSE,Male,2022
+33291,EWS,CVR College of Engineering,CSE,Female,2022
+34146,SC,CVR College of Engineering,CSE,Female,2022
+50293,BC-A,CVR College of Engineering,CSE,Female,2023
+16431,BC-B,CVR College of Engineering,CSE,Female,2023
+43883,BC-D,CVR College of Engineering,CSE,Female,2023
+26445,EWS,CVR College of Engineering,CSE,Female,2023
+30098,OC,CVR College of Engineering,CSE,Male,2023
+33395,BC-A,CVR College of Engineering,CSE,Male,2024
+53790,BC-A,CVR College of Engineering,CSE,Male,2024
+21555,BC-B,CVR College of Engineering,CSE,Male,2024
+48785,BC-C,CVR College of Engineering,CSE,Female,2024
+23331,BC-D,CVR College of Engineering,CSE,Female,2024
+57961,BC-E,CVR College of Engineering,CSE,Female,2024
+20793,BC-A,CVR College of Engineering,CSE,Male,2025
+34184,BC-A,CVR College of Engineering,CSE,Female,2025
+7921,BC-C,CVR College of Engineering,CSE,Male,2025
+49318,BC-D,CVR College of Engineering,CSE,Female,2025
+1900,BC-E,CVR College of Engineering,CSE,Male,2025
+22730,OC,CVR College of Engineering,CSE,Female,2025
+40342,BC-E,CVR College of Engineering,CSM,Male,2022
+41136,BC-E,CVR College of Engineering,CSM,Female,2022
+51309,BC-E,CVR College of Engineering,CSM,Male,2022
+56743,BC-E,CVR College of Engineering,CSM,Male,2022
+21393,EWS,CVR College of Engineering,CSM,Male,2022
+18739,OC,CVR College of Engineering,CSM,Female,2022
+58655,SC,CVR College of Engineering,CSM,Male,2022
+58672,BC-B,CVR College of Engineering,CSM,Female,2023
+53737,BC-E,CVR College of Engineering,CSM,Male,2023
+12964,EWS,CVR College of Engineering,CSM,Female,2023
+57399,EWS,CVR College of Engineering,CSM,Female,2023
+47179,OC,CVR College of Engineering,CSM,Female,2023
+10451,SC,CVR College of Engineering,CSM,Male,2023
+1047,BC-B,CVR College of Engineering,CSM,Female,2024
+51114,BC-C,CVR College of Engineering,CSM,Female,2024
+59294,BC-E,CVR College of Engineering,CSM,Male,2024
+2163,ST,CVR College of Engineering,CSM,Male,2024
+37031,ST,CVR College of Engineering,CSM,Female,2024
+56766,ST,CVR College of Engineering,CSM,Male,2024
+50272,BC-A,CVR College of Engineering,CSM,Female,2025
+3319,BC-D,CVR College of Engineering,CSM,Female,2025
+15657,BC-D,CVR College of Engineering,CSM,Male,2025
+1860,EWS,CVR College of Engineering,CSM,Female,2025
+21024,OC,CVR College of Engineering,CSM,Female,2025
+1761,SC,CVR College of Engineering,CSM,Female,2025
+22060,ST,CVR College of Engineering,CSM,Female,2025
+39914,BC-B,CVR College of Engineering,ECE,Female,2022
+7596,BC-D,CVR College of Engineering,ECE,Male,2022
+46551,BC-D,CVR College of Engineering,ECE,Female,2022
+54078,BC-E,CVR College of Engineering,ECE,Female,2022
+42216,OC,CVR College of Engineering,ECE,Male,2022
+8054,BC-A,CVR College of Engineering,ECE,Male,2023
+38188,BC-A,CVR College of Engineering,ECE,Female,2023
+28540,EWS,CVR College of Engineering,ECE,Male,2023
+4392,OC,CVR College of Engineering,ECE,Male,2023
+3721,SC,CVR College of Engineering,ECE,Female,2023
+17962,BC-A,CVR College of Engineering,ECE,Female,2024
+6624,EWS,CVR College of Engineering,ECE,Female,2024
+57387,EWS,CVR College of Engineering,ECE,Female,2024
+12379,OC,CVR College of Engineering,ECE,Female,2024
+15365,SC,CVR College of Engineering,ECE,Female,2024
+29686,SC,CVR College of Engineering,ECE,Male,2024
+51392,ST,CVR College of Engineering,ECE,Male,2024
+5062,BC-A,CVR College of Engineering,ECE,Female,2025
+9486,BC-A,CVR College of Engineering,ECE,Female,2025
+26676,BC-A,CVR College of Engineering,ECE,Male,2025
+12211,BC-B,CVR College of Engineering,ECE,Male,2025
+44536,EWS,CVR College of Engineering,ECE,Female,2025
+52723,EWS,CVR College of Engineering,ECE,Female,2025
+27003,OC,CVR College of Engineering,ECE,Female,2025
+2721,ST,CVR College of Engineering,ECE,Male,2025
+52695,BC-A,CVR College of Engineering,EEE,Female,2022
+18196,BC-B,CVR College of Engineering,EEE,Female,2022
+10032,BC-D,CVR College of Engineering,EEE,Male,2022
+38655,BC-D,CVR College of Engineering,EEE,Male,2022
+48263,BC-E,CVR College of Engineering,EEE,Male,2022
+32884,ST,CVR College of Engineering,EEE,Male,2022
+8693,BC-B,CVR College of Engineering,EEE,Male,2023
+1397,BC-C,CVR College of Engineering,EEE,Male,2023
+38789,BC-D,CVR College of Engineering,EEE,Male,2023
+49177,SC,CVR College of Engineering,EEE,Male,2023
+53378,SC,CVR College of Engineering,EEE,Male,2023
+37315,BC-A,CVR College of Engineering,EEE,Female,2024
+56086,BC-A,CVR College of Engineering,EEE,Female,2024
+4643,BC-B,CVR College of Engineering,EEE,Female,2024
+21861,BC-B,CVR College of Engineering,EEE,Female,2024
+28212,BC-E,CVR College of Engineering,EEE,Male,2024
+13345,SC,CVR College of Engineering,EEE,Female,2024
+16262,SC,CVR College of Engineering,EEE,Male,2024
+34775,BC-A,CVR College of Engineering,EEE,Female,2025
+58787,BC-B,CVR College of Engineering,EEE,Male,2025
+38596,BC-C,CVR College of Engineering,EEE,Female,2025
+33605,BC-D,CVR College of Engineering,EEE,Male,2025
+58925,BC-D,CVR College of Engineering,EEE,Female,2025
+5980,OC,CVR College of Engineering,EEE,Female,2025
+46016,BC-B,CVR College of Engineering,IT,Female,2022
+49380,BC-D,CVR College of Engineering,IT,Female,2022
+42352,EWS,CVR College of Engineering,IT,Female,2022
+53671,OC,CVR College of Engineering,IT,Female,2022
+2917,SC,CVR College of Engineering,IT,Female,2022
+29851,ST,CVR College of Engineering,IT,Female,2022
+10250,BC-C,CVR College of Engineering,IT,Female,2023
+26561,BC-C,CVR College of Engineering,IT,Female,2023
+29145,BC-D,CVR College of Engineering,IT,Male,2023
+46670,BC-D,CVR College of Engineering,IT,Female,2023
+25939,BC-E,CVR College of Engineering,IT,Female,2023
+23583,ST,CVR College of Engineering,IT,Female,2023
+52142,BC-A,CVR College of Engineering,IT,Female,2024
+9577,BC-C,CVR College of Engineering,IT,Male,2024
+11711,BC-C,CVR College of Engineering,IT,Male,2024
+49459,BC-D,CVR College of Engineering,IT,Male,2024
+43233,SC,CVR College of Engineering,IT,Female,2024
+10786,ST,CVR College of Engineering,IT,Female,2024
+8912,BC-A,CVR College of Engineering,IT,Male,2025
+13154,BC-B,CVR College of Engineering,IT,Female,2025
+49408,BC-B,CVR College of Engineering,IT,Female,2025
+31622,BC-E,CVR College of Engineering,IT,Female,2025
+6547,OC,CVR College of Engineering,IT,Male,2025
+35269,OC,CVR College of Engineering,IT,Male,2025
+5406,ST,CVR College of Engineering,IT,Female,2025
+36590,BC-D,CVR College of Engineering,MECH,Male,2022
+33754,BC-E,CVR College of Engineering,MECH,Male,2022
+22466,EWS,CVR College of Engineering,MECH,Female,2022
+27707,EWS,CVR College of Engineering,MECH,Female,2022
+38872,EWS,CVR College of Engineering,MECH,Female,2022
+18125,ST,CVR College of Engineering,MECH,Male,2022
+32121,BC-A,CVR College of Engineering,MECH,Male,2023
+31300,BC-B,CVR College of Engineering,MECH,Female,2023
+56262,BC-B,CVR College of Engineering,MECH,Male,2023
+20326,BC-E,CVR College of Engineering,MECH,Male,2023
+36570,SC,CVR College of Engineering,MECH,Female,2023
+50706,SC,CVR College of Engineering,MECH,Female,2023
+11843,BC-A,CVR College of Engineering,MECH,Female,2024
+40823,BC-D,CVR College of Engineering,MECH,Male,2024
+58727,BC-D,CVR College of Engineering,MECH,Male,2024
+49291,BC-E,CVR College of Engineering,MECH,Male,2024
+55061,OC,CVR College of Engineering,MECH,Male,2024
+19471,BC-B,CVR College of Engineering,MECH,Female,2025
+17810,BC-C,CVR College of Engineering,MECH,Female,2025
+23291,EWS,CVR College of Engineering,MECH,Male,2025
+26146,SC,CVR College of Engineering,MECH,Female,2025
+15624,ST,CVR College of Engineering,MECH,Female,2025
+21742,ST,CVR College of Engineering,MECH,Male,2025
+11683,BC-B,JNTU Hyderabad,AIML,Male,2022
+48655,BC-D,JNTU Hyderabad,AIML,Male,2022
+1545,BC-E,JNTU Hyderabad,AIML,Male,2022
+12026,EWS,JNTU Hyderabad,AIML,Male,2022
+7815,OC,JNTU Hyderabad,AIML,Female,2022
+43111,OC,JNTU Hyderabad,AIML,Male,2022
+43142,ST,JNTU Hyderabad,AIML,Male,2022
+46902,BC-D,JNTU Hyderabad,AIML,Male,2023
+14555,BC-E,JNTU Hyderabad,AIML,Female,2023
+18541,EWS,JNTU Hyderabad,AIML,Male,2023
+5847,SC,JNTU Hyderabad,AIML,Female,2023
+5919,SC,JNTU Hyderabad,AIML,Male,2023
+14168,ST,JNTU Hyderabad,AIML,Male,2023
+38366,BC-B,JNTU Hyderabad,AIML,Female,2024
+28826,BC-D,JNTU Hyderabad,AIML,Female,2024
+44491,EWS,JNTU Hyderabad,AIML,Male,2024
+4304,OC,JNTU Hyderabad,AIML,Male,2024
+12290,OC,JNTU Hyderabad,AIML,Male,2024
+17582,OC,JNTU Hyderabad,AIML,Female,2024
+9698,ST,JNTU Hyderabad,AIML,Female,2024
+10701,BC-B,JNTU Hyderabad,AIML,Male,2025
+38368,BC-B,JNTU Hyderabad,AIML,Male,2025
+57689,BC-D,JNTU Hyderabad,AIML,Male,2025
+40639,EWS,JNTU Hyderabad,AIML,Female,2025
+55500,OC,JNTU Hyderabad,AIML,Female,2025
+16246,BC-A,JNTU Hyderabad,CIVIL,Female,2022
+14443,BC-B,JNTU Hyderabad,CIVIL,Male,2022
+16850,BC-B,JNTU Hyderabad,CIVIL,Male,2022
+28680,BC-B,JNTU Hyderabad,CIVIL,Female,2022
+20429,BC-D,JNTU Hyderabad,CIVIL,Female,2022
+45361,EWS,JNTU Hyderabad,CIVIL,Male,2022
+11945,OC,JNTU Hyderabad,CIVIL,Female,2022
+30023,OC,JNTU Hyderabad,CIVIL,Male,2022
+41846,SC,JNTU Hyderabad,CIVIL,Male,2022
+23253,BC-B,JNTU Hyderabad,CIVIL,Male,2023
+48310,BC-D,JNTU Hyderabad,CIVIL,Female,2023
+32751,BC-E,JNTU Hyderabad,CIVIL,Female,2023
+52937,OC,JNTU Hyderabad,CIVIL,Male,2023
+36120,ST,JNTU Hyderabad,CIVIL,Male,2023
+57691,BC-C,JNTU Hyderabad,CIVIL,Female,2024
+22876,BC-D,JNTU Hyderabad,CIVIL,Male,2024
+7491,BC-E,JNTU Hyderabad,CIVIL,Male,2024
+37146,OC,JNTU Hyderabad,CIVIL,Male,2024
+24835,ST,JNTU Hyderabad,CIVIL,Female,2024
+41443,ST,JNTU Hyderabad,CIVIL,Male,2024
+34911,BC-A,JNTU Hyderabad,CIVIL,Female,2025
+28945,BC-B,JNTU Hyderabad,CIVIL,Male,2025
+43162,EWS,JNTU Hyderabad,CIVIL,Female,2025
+15824,SC,JNTU Hyderabad,CIVIL,Female,2025
+21161,SC,JNTU Hyderabad,CIVIL,Male,2025
+5042,ST,JNTU Hyderabad,CIVIL,Female,2025
+33479,ST,JNTU Hyderabad,CIVIL,Male,2025
+23697,BC-A,JNTU Hyderabad,CSE,Female,2022
+4696,BC-B,JNTU Hyderabad,CSE,Female,2022
+59011,BC-E,JNTU Hyderabad,CSE,Female,2022
+59533,BC-E,JNTU Hyderabad,CSE,Female,2022
+7779,ST,JNTU Hyderabad,CSE,Male,2022
+22093,BC-D,JNTU Hyderabad,CSE,Female,2023
+41747,BC-E,JNTU Hyderabad,CSE,Male,2023
+49505,BC-E,JNTU Hyderabad,CSE,Female,2023
+5063,OC,JNTU Hyderabad,CSE,Female,2023
+45211,OC,JNTU Hyderabad,CSE,Female,2023
+27806,ST,JNTU Hyderabad,CSE,Female,2023
+13585,BC-B,JNTU Hyderabad,CSE,Male,2024
+16782,BC-B,JNTU Hyderabad,CSE,Female,2024
+24115,BC-B,JNTU Hyderabad,CSE,Female,2024
+24673,BC-D,JNTU Hyderabad,CSE,Male,2024
+46240,OC,JNTU Hyderabad,CSE,Male,2024
+31470,BC-C,JNTU Hyderabad,CSE,Female,2025
+29832,BC-D,JNTU Hyderabad,CSE,Female,2025
+56647,EWS,JNTU Hyderabad,CSE,Female,2025
+35243,SC,JNTU Hyderabad,CSE,Female,2025
+55713,SC,JNTU Hyderabad,CSE,Female,2025
+3705,BC-A,JNTU Hyderabad,CSM,Male,2022
+57769,BC-B,JNTU Hyderabad,CSM,Male,2022
+30449,BC-D,JNTU Hyderabad,CSM,Female,2022
+8091,BC-E,JNTU Hyderabad,CSM,Female,2022
+42788,SC,JNTU Hyderabad,CSM,Female,2022
+27206,BC-A,JNTU Hyderabad,CSM,Male,2023
+43192,BC-B,JNTU Hyderabad,CSM,Female,2023
+59283,BC-C,JNTU Hyderabad,CSM,Female,2023
+28229,BC-E,JNTU Hyderabad,CSM,Female,2023
+29868,SC,JNTU Hyderabad,CSM,Male,2023
+52333,SC,JNTU Hyderabad,CSM,Female,2023
+28603,ST,JNTU Hyderabad,CSM,Female,2023
+2760,BC-A,JNTU Hyderabad,CSM,Male,2024
+17394,BC-D,JNTU Hyderabad,CSM,Female,2024
+16687,EWS,JNTU Hyderabad,CSM,Male,2024
+21144,EWS,JNTU Hyderabad,CSM,Female,2024
+23954,EWS,JNTU Hyderabad,CSM,Male,2024
+11333,OC,JNTU Hyderabad,CSM,Female,2024
+20512,BC-A,JNTU Hyderabad,CSM,Male,2025
+31670,BC-A,JNTU Hyderabad,CSM,Male,2025
+57488,BC-A,JNTU Hyderabad,CSM,Female,2025
+42078,BC-B,JNTU Hyderabad,CSM,Female,2025
+49935,BC-C,JNTU Hyderabad,CSM,Female,2025
+55848,EWS,JNTU Hyderabad,CSM,Female,2025
+9862,BC-C,JNTU Hyderabad,ECE,Male,2022
+43998,BC-C,JNTU Hyderabad,ECE,Male,2022
+51555,BC-E,JNTU Hyderabad,ECE,Female,2022
+14386,OC,JNTU Hyderabad,ECE,Male,2022
+18826,OC,JNTU Hyderabad,ECE,Male,2022
+38051,ST,JNTU Hyderabad,ECE,Male,2022
+25310,BC-C,JNTU Hyderabad,ECE,Male,2023
+3133,BC-D,JNTU Hyderabad,ECE,Male,2023
+14076,SC,JNTU Hyderabad,ECE,Female,2023
+10684,ST,JNTU Hyderabad,ECE,Male,2023
+33716,ST,JNTU Hyderabad,ECE,Female,2023
+3738,BC-A,JNTU Hyderabad,ECE,Female,2024
+29405,BC-C,JNTU Hyderabad,ECE,Female,2024
+30865,BC-E,JNTU Hyderabad,ECE,Male,2024
+3851,EWS,JNTU Hyderabad,ECE,Male,2024
+45829,OC,JNTU Hyderabad,ECE,Male,2024
+25883,BC-A,JNTU Hyderabad,ECE,Male,2025
+42054,BC-A,JNTU Hyderabad,ECE,Male,2025
+9054,BC-B,JNTU Hyderabad,ECE,Male,2025
+19915,BC-C,JNTU Hyderabad,ECE,Female,2025
+36823,ST,JNTU Hyderabad,ECE,Male,2025
+30629,BC-A,JNTU Hyderabad,EEE,Male,2022
+32058,BC-A,JNTU Hyderabad,EEE,Male,2022
+6032,BC-C,JNTU Hyderabad,EEE,Female,2022
+32465,BC-C,JNTU Hyderabad,EEE,Female,2022
+24071,BC-D,JNTU Hyderabad,EEE,Male,2022
+39371,BC-D,JNTU Hyderabad,EEE,Male,2022
+17827,BC-A,JNTU Hyderabad,EEE,Male,2023
+51105,BC-B,JNTU Hyderabad,EEE,Female,2023
+2449,BC-D,JNTU Hyderabad,EEE,Male,2023
+38617,OC,JNTU Hyderabad,EEE,Female,2023
+56536,OC,JNTU Hyderabad,EEE,Male,2023
+7868,SC,JNTU Hyderabad,EEE,Female,2023
+31886,BC-A,JNTU Hyderabad,EEE,Male,2024
+45326,BC-A,JNTU Hyderabad,EEE,Female,2024
+55317,BC-A,JNTU Hyderabad,EEE,Male,2024
+59502,BC-E,JNTU Hyderabad,EEE,Male,2024
+45943,ST,JNTU Hyderabad,EEE,Male,2024
+8185,BC-D,JNTU Hyderabad,EEE,Male,2025
+17680,EWS,JNTU Hyderabad,EEE,Male,2025
+38897,EWS,JNTU Hyderabad,EEE,Female,2025
+26415,OC,JNTU Hyderabad,EEE,Male,2025
+32769,OC,JNTU Hyderabad,EEE,Female,2025
+10612,BC-D,JNTU Hyderabad,IT,Female,2022
+25624,BC-D,JNTU Hyderabad,IT,Female,2022
+26159,BC-D,JNTU Hyderabad,IT,Male,2022
+7703,EWS,JNTU Hyderabad,IT,Male,2022
+34619,EWS,JNTU Hyderabad,IT,Male,2022
+35557,OC,JNTU Hyderabad,IT,Male,2022
+38059,ST,JNTU Hyderabad,IT,Female,2022
+32038,BC-B,JNTU Hyderabad,IT,Female,2023
+12507,OC,JNTU Hyderabad,IT,Male,2023
+37705,OC,JNTU Hyderabad,IT,Female,2023
+32425,SC,JNTU Hyderabad,IT,Male,2023
+2929,ST,JNTU Hyderabad,IT,Female,2023
+10820,BC-A,JNTU Hyderabad,IT,Male,2024
+22609,BC-A,JNTU Hyderabad,IT,Male,2024
+23259,BC-A,JNTU Hyderabad,IT,Female,2024
+51718,BC-B,JNTU Hyderabad,IT,Male,2024
+29834,BC-C,JNTU Hyderabad,IT,Male,2024
+1308,OC,JNTU Hyderabad,IT,Male,2024
+7357,SC,JNTU Hyderabad,IT,Female,2024
+42328,SC,JNTU Hyderabad,IT,Female,2024
+4546,BC-B,JNTU Hyderabad,IT,Female,2025
+58763,BC-C,JNTU Hyderabad,IT,Male,2025
+5554,BC-D,JNTU Hyderabad,IT,Male,2025
+31030,BC-E,JNTU Hyderabad,IT,Male,2025
+52355,SC,JNTU Hyderabad,IT,Male,2025
+7742,ST,JNTU Hyderabad,IT,Male,2025
+8771,ST,JNTU Hyderabad,IT,Female,2025
+42053,ST,JNTU Hyderabad,IT,Female,2025
+11378,BC-B,JNTU Hyderabad,MECH,Male,2022
+54522,BC-E,JNTU Hyderabad,MECH,Male,2022
+56353,BC-E,JNTU Hyderabad,MECH,Male,2022
+55394,SC,JNTU Hyderabad,MECH,Female,2022
+54465,ST,JNTU Hyderabad,MECH,Female,2022
+8870,BC-B,JNTU Hyderabad,MECH,Male,2023
+20180,BC-B,JNTU Hyderabad,MECH,Male,2023
+12961,BC-C,JNTU Hyderabad,MECH,Female,2023
+30404,BC-C,JNTU Hyderabad,MECH,Male,2023
+51784,BC-C,JNTU Hyderabad,MECH,Male,2023
+11823,BC-D,JNTU Hyderabad,MECH,Female,2023
+55420,BC-D,JNTU Hyderabad,MECH,Male,2023
+17997,OC,JNTU Hyderabad,MECH,Male,2023
+45241,OC,JNTU Hyderabad,MECH,Female,2023
+17013,BC-A,JNTU Hyderabad,MECH,Male,2024
+42116,BC-A,JNTU Hyderabad,MECH,Male,2024
+29563,BC-B,JNTU Hyderabad,MECH,Female,2024
+16768,OC,JNTU Hyderabad,MECH,Male,2024
+25424,OC,JNTU Hyderabad,MECH,Female,2024
+1320,BC-B,JNTU Hyderabad,MECH,Male,2025
+57117,BC-C,JNTU Hyderabad,MECH,Male,2025
+13649,BC-D,JNTU Hyderabad,MECH,Male,2025
+51262,BC-D,JNTU Hyderabad,MECH,Male,2025
+27036,BC-E,JNTU Hyderabad,MECH,Female,2025
+50452,BC-E,JNTU Hyderabad,MECH,Male,2025
+4078,OC,JNTU Hyderabad,MECH,Female,2025
+9256,OC,JNTU Hyderabad,MECH,Male,2025
+56291,SC,JNTU Hyderabad,MECH,Female,2025
+29500,BC-B,MGIT Hyderabad,AIML,Male,2022
+51887,BC-C,MGIT Hyderabad,AIML,Male,2022
+53724,EWS,MGIT Hyderabad,AIML,Male,2022
+19078,OC,MGIT Hyderabad,AIML,Female,2022
+36779,ST,MGIT Hyderabad,AIML,Female,2022
+37856,BC-B,MGIT Hyderabad,AIML,Female,2023
+54881,BC-C,MGIT Hyderabad,AIML,Female,2023
+35816,BC-D,MGIT Hyderabad,AIML,Male,2023
+15194,OC,MGIT Hyderabad,AIML,Female,2023
+10031,SC,MGIT Hyderabad,AIML,Female,2023
+46666,SC,MGIT Hyderabad,AIML,Male,2023
+28703,BC-C,MGIT Hyderabad,AIML,Female,2024
+56359,BC-C,MGIT Hyderabad,AIML,Male,2024
+13868,OC,MGIT Hyderabad,AIML,Female,2024
+9280,SC,MGIT Hyderabad,AIML,Female,2024
+52139,SC,MGIT Hyderabad,AIML,Female,2024
+45719,ST,MGIT Hyderabad,AIML,Female,2024
+2157,BC-A,MGIT Hyderabad,AIML,Female,2025
+6999,BC-A,MGIT Hyderabad,AIML,Male,2025
+31219,BC-D,MGIT Hyderabad,AIML,Male,2025
+44973,OC,MGIT Hyderabad,AIML,Female,2025
+29442,ST,MGIT Hyderabad,AIML,Female,2025
+50235,BC-A,MGIT Hyderabad,CIVIL,Male,2022
+24130,BC-E,MGIT Hyderabad,CIVIL,Male,2022
+33239,EWS,MGIT Hyderabad,CIVIL,Female,2022
+31735,OC,MGIT Hyderabad,CIVIL,Male,2022
+46604,OC,MGIT Hyderabad,CIVIL,Female,2022
+23320,ST,MGIT Hyderabad,CIVIL,Female,2022
+33147,ST,MGIT Hyderabad,CIVIL,Female,2022
+46485,BC-A,MGIT Hyderabad,CIVIL,Male,2023
+56669,BC-D,MGIT Hyderabad,CIVIL,Male,2023
+20144,BC-E,MGIT Hyderabad,CIVIL,Female,2023
+57450,EWS,MGIT Hyderabad,CIVIL,Female,2023
+20428,SC,MGIT Hyderabad,CIVIL,Male,2023
+13076,ST,MGIT Hyderabad,CIVIL,Male,2023
+36200,BC-B,MGIT Hyderabad,CIVIL,Female,2024
+4114,BC-C,MGIT Hyderabad,CIVIL,Female,2024
+16089,BC-D,MGIT Hyderabad,CIVIL,Male,2024
+3608,ST,MGIT Hyderabad,CIVIL,Female,2024
+39205,ST,MGIT Hyderabad,CIVIL,Male,2024
+26023,BC-B,MGIT Hyderabad,CIVIL,Male,2025
+26581,BC-B,MGIT Hyderabad,CIVIL,Male,2025
+25748,BC-D,MGIT Hyderabad,CIVIL,Male,2025
+35347,BC-D,MGIT Hyderabad,CIVIL,Female,2025
+15034,OC,MGIT Hyderabad,CIVIL,Female,2025
+30906,OC,MGIT Hyderabad,CIVIL,Female,2025
+36338,OC,MGIT Hyderabad,CIVIL,Female,2025
+19311,SC,MGIT Hyderabad,CIVIL,Female,2025
+49966,ST,MGIT Hyderabad,CIVIL,Female,2025
+2423,BC-A,MGIT Hyderabad,CSE,Female,2022
+23516,BC-B,MGIT Hyderabad,CSE,Male,2022
+40426,BC-D,MGIT Hyderabad,CSE,Male,2022
+23176,BC-E,MGIT Hyderabad,CSE,Male,2022
+10499,ST,MGIT Hyderabad,CSE,Female,2022
+49411,BC-B,MGIT Hyderabad,CSE,Male,2023
+33573,BC-D,MGIT Hyderabad,CSE,Male,2023
+13886,EWS,MGIT Hyderabad,CSE,Female,2023
+48575,OC,MGIT Hyderabad,CSE,Female,2023
+10211,SC,MGIT Hyderabad,CSE,Female,2023
+36438,BC-B,MGIT Hyderabad,CSE,Female,2024
+3415,SC,MGIT Hyderabad,CSE,Male,2024
+3744,SC,MGIT Hyderabad,CSE,Female,2024
+31644,SC,MGIT Hyderabad,CSE,Female,2024
+38927,SC,MGIT Hyderabad,CSE,Female,2024
+33595,BC-B,MGIT Hyderabad,CSE,Female,2025
+31694,BC-D,MGIT Hyderabad,CSE,Male,2025
+43614,BC-D,MGIT Hyderabad,CSE,Female,2025
+55792,BC-D,MGIT Hyderabad,CSE,Male,2025
+59055,BC-D,MGIT Hyderabad,CSE,Female,2025
+44736,OC,MGIT Hyderabad,CSE,Male,2025
+24359,SC,MGIT Hyderabad,CSE,Female,2025
+14376,ST,MGIT Hyderabad,CSE,Male,2025
+5384,BC-A,MGIT Hyderabad,CSM,Female,2022
+26285,BC-A,MGIT Hyderabad,CSM,Male,2022
+30100,BC-C,MGIT Hyderabad,CSM,Female,2022
+50144,BC-C,MGIT Hyderabad,CSM,Female,2022
+5914,EWS,MGIT Hyderabad,CSM,Female,2022
+17083,ST,MGIT Hyderabad,CSM,Female,2022
+20918,BC-C,MGIT Hyderabad,CSM,Female,2023
+24589,BC-E,MGIT Hyderabad,CSM,Female,2023
+36101,BC-E,MGIT Hyderabad,CSM,Male,2023
+52980,EWS,MGIT Hyderabad,CSM,Female,2023
+22699,ST,MGIT Hyderabad,CSM,Male,2023
+26613,BC-C,MGIT Hyderabad,CSM,Female,2024
+24580,BC-D,MGIT Hyderabad,CSM,Male,2024
+27989,BC-D,MGIT Hyderabad,CSM,Male,2024
+54794,BC-E,MGIT Hyderabad,CSM,Female,2024
+57427,EWS,MGIT Hyderabad,CSM,Male,2024
+41427,ST,MGIT Hyderabad,CSM,Male,2024
+39937,BC-A,MGIT Hyderabad,CSM,Female,2025
+42937,BC-B,MGIT Hyderabad,CSM,Female,2025
+19329,BC-D,MGIT Hyderabad,CSM,Female,2025
+58873,BC-D,MGIT Hyderabad,CSM,Male,2025
+39645,OC,MGIT Hyderabad,CSM,Male,2025
+58252,OC,MGIT Hyderabad,CSM,Female,2025
+57925,ST,MGIT Hyderabad,CSM,Male,2025
+26697,BC-A,MGIT Hyderabad,ECE,Female,2022
+28953,BC-A,MGIT Hyderabad,ECE,Male,2022
+50523,BC-A,MGIT Hyderabad,ECE,Male,2022
+1426,BC-B,MGIT Hyderabad,ECE,Male,2022
+12028,OC,MGIT Hyderabad,ECE,Male,2022
+32777,OC,MGIT Hyderabad,ECE,Male,2022
+25087,BC-A,MGIT Hyderabad,ECE,Male,2023
+57962,BC-A,MGIT Hyderabad,ECE,Male,2023
+15572,BC-C,MGIT Hyderabad,ECE,Male,2023
+26233,BC-D,MGIT Hyderabad,ECE,Female,2023
+50749,OC,MGIT Hyderabad,ECE,Male,2023
+22680,SC,MGIT Hyderabad,ECE,Female,2023
+7650,BC-C,MGIT Hyderabad,ECE,Female,2024
+36842,BC-C,MGIT Hyderabad,ECE,Male,2024
+21568,BC-D,MGIT Hyderabad,ECE,Female,2024
+47673,BC-E,MGIT Hyderabad,ECE,Female,2024
+51843,BC-E,MGIT Hyderabad,ECE,Female,2024
+37450,OC,MGIT Hyderabad,ECE,Male,2024
+51118,BC-D,MGIT Hyderabad,ECE,Female,2025
+19779,BC-E,MGIT Hyderabad,ECE,Female,2025
+53715,BC-E,MGIT Hyderabad,ECE,Female,2025
+30256,OC,MGIT Hyderabad,ECE,Male,2025
+21038,SC,MGIT Hyderabad,ECE,Male,2025
+6653,BC-A,MGIT Hyderabad,EEE,Male,2022
+58565,BC-C,MGIT Hyderabad,EEE,Female,2022
+5394,BC-D,MGIT Hyderabad,EEE,Female,2022
+8261,BC-E,MGIT Hyderabad,EEE,Female,2022
+10126,OC,MGIT Hyderabad,EEE,Male,2022
+37615,OC,MGIT Hyderabad,EEE,Male,2022
+9331,SC,MGIT Hyderabad,EEE,Male,2022
+27127,BC-A,MGIT Hyderabad,EEE,Female,2023
+2861,BC-C,MGIT Hyderabad,EEE,Female,2023
+21155,BC-C,MGIT Hyderabad,EEE,Female,2023
+16239,BC-E,MGIT Hyderabad,EEE,Male,2023
+30818,ST,MGIT Hyderabad,EEE,Male,2023
+12847,BC-A,MGIT Hyderabad,EEE,Male,2024
+9999,BC-B,MGIT Hyderabad,EEE,Female,2024
+39512,BC-B,MGIT Hyderabad,EEE,Male,2024
+37434,BC-E,MGIT Hyderabad,EEE,Female,2024
+3784,EWS,MGIT Hyderabad,EEE,Female,2024
+14750,EWS,MGIT Hyderabad,EEE,Female,2024
+17304,BC-B,MGIT Hyderabad,EEE,Female,2025
+31911,BC-D,MGIT Hyderabad,EEE,Female,2025
+59117,BC-D,MGIT Hyderabad,EEE,Female,2025
+39131,BC-E,MGIT Hyderabad,EEE,Male,2025
+58911,SC,MGIT Hyderabad,EEE,Female,2025
+7302,BC-A,MGIT Hyderabad,IT,Male,2022
+19795,BC-A,MGIT Hyderabad,IT,Male,2022
+21004,BC-A,MGIT Hyderabad,IT,Female,2022
+37778,BC-B,MGIT Hyderabad,IT,Female,2022
+24534,OC,MGIT Hyderabad,IT,Male,2022
+47833,OC,MGIT Hyderabad,IT,Male,2022
+41825,SC,MGIT Hyderabad,IT,Male,2022
+57323,SC,MGIT Hyderabad,IT,Male,2022
+17871,BC-A,MGIT Hyderabad,IT,Male,2023
+48848,BC-B,MGIT Hyderabad,IT,Male,2023
+35765,BC-D,MGIT Hyderabad,IT,Female,2023
+39623,EWS,MGIT Hyderabad,IT,Male,2023
+41388,OC,MGIT Hyderabad,IT,Female,2023
+34770,SC,MGIT Hyderabad,IT,Male,2023
+51476,BC-A,MGIT Hyderabad,IT,Female,2024
+54868,BC-D,MGIT Hyderabad,IT,Male,2024
+48618,BC-E,MGIT Hyderabad,IT,Female,2024
+20632,EWS,MGIT Hyderabad,IT,Male,2024
+35819,SC,MGIT Hyderabad,IT,Female,2024
+46398,ST,MGIT Hyderabad,IT,Male,2024
+6008,BC-C,MGIT Hyderabad,IT,Male,2025
+3017,BC-E,MGIT Hyderabad,IT,Male,2025
+35510,BC-E,MGIT Hyderabad,IT,Male,2025
+21587,EWS,MGIT Hyderabad,IT,Male,2025
+59391,EWS,MGIT Hyderabad,IT,Female,2025
+6477,OC,MGIT Hyderabad,IT,Male,2025
+47170,OC,MGIT Hyderabad,IT,Female,2025
+13522,ST,MGIT Hyderabad,IT,Male,2025
+24384,BC-C,MGIT Hyderabad,MECH,Female,2022
+8292,EWS,MGIT Hyderabad,MECH,Female,2022
+9292,EWS,MGIT Hyderabad,MECH,Male,2022
+34697,EWS,MGIT Hyderabad,MECH,Female,2022
+43507,EWS,MGIT Hyderabad,MECH,Female,2022
+56402,SC,MGIT Hyderabad,MECH,Female,2022
+29175,ST,MGIT Hyderabad,MECH,Male,2022
+7010,BC-B,MGIT Hyderabad,MECH,Female,2023
+44503,BC-B,MGIT Hyderabad,MECH,Male,2023
+7193,EWS,MGIT Hyderabad,MECH,Male,2023
+38712,EWS,MGIT Hyderabad,MECH,Female,2023
+20394,OC,MGIT Hyderabad,MECH,Female,2023
+47796,BC-A,MGIT Hyderabad,MECH,Male,2024
+13772,BC-B,MGIT Hyderabad,MECH,Female,2024
+14134,BC-B,MGIT Hyderabad,MECH,Male,2024
+11971,BC-D,MGIT Hyderabad,MECH,Male,2024
+39741,BC-E,MGIT Hyderabad,MECH,Male,2024
+8324,ST,MGIT Hyderabad,MECH,Female,2024
+55821,ST,MGIT Hyderabad,MECH,Male,2024
+9351,BC-A,MGIT Hyderabad,MECH,Female,2025
+12840,BC-A,MGIT Hyderabad,MECH,Male,2025
+33849,BC-C,MGIT Hyderabad,MECH,Male,2025
+26413,BC-E,MGIT Hyderabad,MECH,Female,2025
+39172,BC-E,MGIT Hyderabad,MECH,Female,2025
+18405,SC,MGIT Hyderabad,MECH,Female,2025
+28968,BC-A,VNRVJIET Hyderabad,AIML,Female,2022
+5439,BC-D,VNRVJIET Hyderabad,AIML,Male,2022
+43325,BC-D,VNRVJIET Hyderabad,AIML,Female,2022
+1381,BC-E,VNRVJIET Hyderabad,AIML,Male,2022
+49867,BC-E,VNRVJIET Hyderabad,AIML,Male,2022
+47057,SC,VNRVJIET Hyderabad,AIML,Male,2022
+35649,BC-A,VNRVJIET Hyderabad,AIML,Female,2023
+52512,BC-B,VNRVJIET Hyderabad,AIML,Female,2023
+16009,BC-C,VNRVJIET Hyderabad,AIML,Male,2023
+40897,BC-D,VNRVJIET Hyderabad,AIML,Male,2023
+56926,BC-D,VNRVJIET Hyderabad,AIML,Male,2023
+19582,OC,VNRVJIET Hyderabad,AIML,Male,2023
+23548,BC-C,VNRVJIET Hyderabad,AIML,Male,2024
+50559,BC-C,VNRVJIET Hyderabad,AIML,Female,2024
+49532,BC-E,VNRVJIET Hyderabad,AIML,Male,2024
+11759,EWS,VNRVJIET Hyderabad,AIML,Female,2024
+26623,EWS,VNRVJIET Hyderabad,AIML,Female,2024
+29021,OC,VNRVJIET Hyderabad,AIML,Female,2024
+38702,BC-A,VNRVJIET Hyderabad,AIML,Male,2025
+14220,BC-C,VNRVJIET Hyderabad,AIML,Male,2025
+1756,BC-E,VNRVJIET Hyderabad,AIML,Male,2025
+43944,BC-E,VNRVJIET Hyderabad,AIML,Female,2025
+8150,OC,VNRVJIET Hyderabad,AIML,Female,2025
+47946,SC,VNRVJIET Hyderabad,AIML,Male,2025
+9173,BC-A,VNRVJIET Hyderabad,CIVIL,Male,2022
+42807,BC-E,VNRVJIET Hyderabad,CIVIL,Male,2022
+54471,EWS,VNRVJIET Hyderabad,CIVIL,Female,2022
+25037,OC,VNRVJIET Hyderabad,CIVIL,Male,2022
+33269,OC,VNRVJIET Hyderabad,CIVIL,Male,2022
+10436,SC,VNRVJIET Hyderabad,CIVIL,Male,2022
+13021,SC,VNRVJIET Hyderabad,CIVIL,Female,2022
+41894,ST,VNRVJIET Hyderabad,CIVIL,Female,2022
+56701,BC-B,VNRVJIET Hyderabad,CIVIL,Female,2023
+24614,BC-C,VNRVJIET Hyderabad,CIVIL,Female,2023
+13969,BC-D,VNRVJIET Hyderabad,CIVIL,Male,2023
+43470,EWS,VNRVJIET Hyderabad,CIVIL,Male,2023
+34080,SC,VNRVJIET Hyderabad,CIVIL,Male,2023
+8099,EWS,VNRVJIET Hyderabad,CIVIL,Female,2024
+39190,EWS,VNRVJIET Hyderabad,CIVIL,Male,2024
+39540,EWS,VNRVJIET Hyderabad,CIVIL,Male,2024
+1071,OC,VNRVJIET Hyderabad,CIVIL,Female,2024
+57739,OC,VNRVJIET Hyderabad,CIVIL,Female,2024
+24053,ST,VNRVJIET Hyderabad,CIVIL,Male,2024
+36218,BC-B,VNRVJIET Hyderabad,CIVIL,Male,2025
+31042,BC-D,VNRVJIET Hyderabad,CIVIL,Female,2025
+1896,BC-E,VNRVJIET Hyderabad,CIVIL,Female,2025
+57282,OC,VNRVJIET Hyderabad,CIVIL,Female,2025
+54169,SC,VNRVJIET Hyderabad,CIVIL,Male,2025
+40067,BC-A,VNRVJIET Hyderabad,CSE,Male,2022
+10780,BC-B,VNRVJIET Hyderabad,CSE,Female,2022
+39578,BC-D,VNRVJIET Hyderabad,CSE,Male,2022
+42888,BC-D,VNRVJIET Hyderabad,CSE,Male,2022
+3194,BC-E,VNRVJIET Hyderabad,CSE,Male,2022
+46530,BC-E,VNRVJIET Hyderabad,CSE,Male,2022
+59691,BC-E,VNRVJIET Hyderabad,CSE,Female,2022
+6580,ST,VNRVJIET Hyderabad,CSE,Female,2022
+24398,BC-C,VNRVJIET Hyderabad,CSE,Female,2023
+15381,BC-D,VNRVJIET Hyderabad,CSE,Male,2023
+52088,BC-D,VNRVJIET Hyderabad,CSE,Male,2023
+34718,OC,VNRVJIET Hyderabad,CSE,Female,2023
+46541,ST,VNRVJIET Hyderabad,CSE,Female,2023
+42119,BC-A,VNRVJIET Hyderabad,CSE,Female,2024
+43470,BC-A,VNRVJIET Hyderabad,CSE,Male,2024
+30529,BC-C,VNRVJIET Hyderabad,CSE,Female,2024
+18490,OC,VNRVJIET Hyderabad,CSE,Male,2024
+44863,OC,VNRVJIET Hyderabad,CSE,Female,2024
+32805,SC,VNRVJIET Hyderabad,CSE,Female,2024
+24464,BC-A,VNRVJIET Hyderabad,CSE,Male,2025
+23777,BC-B,VNRVJIET Hyderabad,CSE,Male,2025
+47848,BC-B,VNRVJIET Hyderabad,CSE,Male,2025
+56953,BC-B,VNRVJIET Hyderabad,CSE,Female,2025
+52013,BC-C,VNRVJIET Hyderabad,CSE,Male,2025
+6944,BC-D,VNRVJIET Hyderabad,CSE,Male,2025
+46829,BC-E,VNRVJIET Hyderabad,CSE,Male,2025
+53317,SC,VNRVJIET Hyderabad,CSE,Female,2025
+38039,ST,VNRVJIET Hyderabad,CSE,Male,2025
+22505,BC-A,VNRVJIET Hyderabad,CSM,Female,2022
+41168,BC-B,VNRVJIET Hyderabad,CSM,Female,2022
+12821,BC-D,VNRVJIET Hyderabad,CSM,Female,2022
+31277,BC-D,VNRVJIET Hyderabad,CSM,Male,2022
+14901,EWS,VNRVJIET Hyderabad,CSM,Female,2022
+26932,EWS,VNRVJIET Hyderabad,CSM,Male,2022
+31369,EWS,VNRVJIET Hyderabad,CSM,Female,2022
+7305,BC-A,VNRVJIET Hyderabad,CSM,Male,2023
+18538,BC-A,VNRVJIET Hyderabad,CSM,Female,2023
+41934,BC-B,VNRVJIET Hyderabad,CSM,Male,2023
+19648,BC-C,VNRVJIET Hyderabad,CSM,Male,2023
+53186,BC-C,VNRVJIET Hyderabad,CSM,Female,2023
+15325,BC-E,VNRVJIET Hyderabad,CSM,Female,2023
+11461,EWS,VNRVJIET Hyderabad,CSM,Male,2023
+19021,EWS,VNRVJIET Hyderabad,CSM,Female,2023
+18147,OC,VNRVJIET Hyderabad,CSM,Female,2023
+40497,SC,VNRVJIET Hyderabad,CSM,Male,2023
+58193,SC,VNRVJIET Hyderabad,CSM,Female,2023
+12730,ST,VNRVJIET Hyderabad,CSM,Female,2023
+14192,BC-B,VNRVJIET Hyderabad,CSM,Male,2024
+21801,BC-B,VNRVJIET Hyderabad,CSM,Female,2024
+54835,BC-B,VNRVJIET Hyderabad,CSM,Male,2024
+6687,BC-C,VNRVJIET Hyderabad,CSM,Male,2024
+16433,BC-D,VNRVJIET Hyderabad,CSM,Female,2024
+27357,BC-D,VNRVJIET Hyderabad,CSM,Male,2024
+26281,BC-E,VNRVJIET Hyderabad,CSM,Female,2024
+33992,SC,VNRVJIET Hyderabad,CSM,Female,2024
+45675,BC-C,VNRVJIET Hyderabad,CSM,Male,2025
+56971,BC-D,VNRVJIET Hyderabad,CSM,Female,2025
+26312,EWS,VNRVJIET Hyderabad,CSM,Female,2025
+6975,ST,VNRVJIET Hyderabad,CSM,Female,2025
+32585,ST,VNRVJIET Hyderabad,CSM,Male,2025
+58902,ST,VNRVJIET Hyderabad,CSM,Male,2025
+1804,BC-A,VNRVJIET Hyderabad,ECE,Male,2022
+40312,BC-D,VNRVJIET Hyderabad,ECE,Male,2022
+34987,BC-E,VNRVJIET Hyderabad,ECE,Female,2022
+14997,SC,VNRVJIET Hyderabad,ECE,Female,2022
+25548,ST,VNRVJIET Hyderabad,ECE,Female,2022
+35749,ST,VNRVJIET Hyderabad,ECE,Male,2022
+51730,BC-A,VNRVJIET Hyderabad,ECE,Male,2023
+47166,BC-B,VNRVJIET Hyderabad,ECE,Female,2023
+55632,BC-C,VNRVJIET Hyderabad,ECE,Female,2023
+13380,BC-E,VNRVJIET Hyderabad,ECE,Male,2023
+10489,EWS,VNRVJIET Hyderabad,ECE,Male,2023
+24809,OC,VNRVJIET Hyderabad,ECE,Female,2023
+5181,SC,VNRVJIET Hyderabad,ECE,Male,2023
+6313,ST,VNRVJIET Hyderabad,ECE,Male,2023
+26297,BC-C,VNRVJIET Hyderabad,ECE,Female,2024
+57983,BC-D,VNRVJIET Hyderabad,ECE,Male,2024
+9950,EWS,VNRVJIET Hyderabad,ECE,Female,2024
+18843,EWS,VNRVJIET Hyderabad,ECE,Male,2024
+26785,OC,VNRVJIET Hyderabad,ECE,Female,2024
+22368,ST,VNRVJIET Hyderabad,ECE,Male,2024
+22123,BC-A,VNRVJIET Hyderabad,ECE,Female,2025
+39587,BC-A,VNRVJIET Hyderabad,ECE,Male,2025
+43781,BC-B,VNRVJIET Hyderabad,ECE,Male,2025
+52030,BC-B,VNRVJIET Hyderabad,ECE,Male,2025
+16650,BC-D,VNRVJIET Hyderabad,ECE,Female,2025
+44148,BC-D,VNRVJIET Hyderabad,ECE,Male,2025
+45694,EWS,VNRVJIET Hyderabad,ECE,Male,2025
+36012,ST,VNRVJIET Hyderabad,ECE,Male,2025
+55720,BC-A,VNRVJIET Hyderabad,EEE,Male,2022
+3216,BC-B,VNRVJIET Hyderabad,EEE,Female,2022
+39990,BC-B,VNRVJIET Hyderabad,EEE,Male,2022
+51780,BC-C,VNRVJIET Hyderabad,EEE,Female,2022
+42416,OC,VNRVJIET Hyderabad,EEE,Male,2022
+28459,BC-A,VNRVJIET Hyderabad,EEE,Male,2023
+17674,BC-B,VNRVJIET Hyderabad,EEE,Male,2023
+37588,BC-B,VNRVJIET Hyderabad,EEE,Female,2023
+34547,EWS,VNRVJIET Hyderabad,EEE,Female,2023
+47959,EWS,VNRVJIET Hyderabad,EEE,Female,2023
+55553,EWS,VNRVJIET Hyderabad,EEE,Female,2023
+16003,SC,VNRVJIET Hyderabad,EEE,Female,2023
+53425,ST,VNRVJIET Hyderabad,EEE,Female,2023
+40410,BC-D,VNRVJIET Hyderabad,EEE,Male,2024
+47361,BC-E,VNRVJIET Hyderabad,EEE,Female,2024
+49882,EWS,VNRVJIET Hyderabad,EEE,Female,2024
+32677,ST,VNRVJIET Hyderabad,EEE,Male,2024
+46694,ST,VNRVJIET Hyderabad,EEE,Male,2024
+59937,ST,VNRVJIET Hyderabad,EEE,Female,2024
+14394,BC-B,VNRVJIET Hyderabad,EEE,Male,2025
+24317,BC-B,VNRVJIET Hyderabad,EEE,Male,2025
+15856,BC-D,VNRVJIET Hyderabad,EEE,Male,2025
+11410,BC-E,VNRVJIET Hyderabad,EEE,Female,2025
+10423,OC,VNRVJIET Hyderabad,EEE,Female,2025
+32433,BC-A,VNRVJIET Hyderabad,IT,Male,2022
+7794,BC-D,VNRVJIET Hyderabad,IT,Male,2022
+29319,BC-D,VNRVJIET Hyderabad,IT,Male,2022
+42828,BC-D,VNRVJIET Hyderabad,IT,Male,2022
+43123,BC-D,VNRVJIET Hyderabad,IT,Male,2022
+2383,ST,VNRVJIET Hyderabad,IT,Female,2022
+20407,BC-A,VNRVJIET Hyderabad,IT,Male,2023
+13308,BC-B,VNRVJIET Hyderabad,IT,Male,2023
+57382,BC-B,VNRVJIET Hyderabad,IT,Female,2023
+16642,BC-D,VNRVJIET Hyderabad,IT,Female,2023
+31460,BC-D,VNRVJIET Hyderabad,IT,Male,2023
+46639,BC-E,VNRVJIET Hyderabad,IT,Male,2023
+22567,OC,VNRVJIET Hyderabad,IT,Female,2023
+8109,BC-B,VNRVJIET Hyderabad,IT,Male,2024
+11882,BC-C,VNRVJIET Hyderabad,IT,Male,2024
+50392,BC-C,VNRVJIET Hyderabad,IT,Female,2024
+45348,BC-D,VNRVJIET Hyderabad,IT,Male,2024
+57258,SC,VNRVJIET Hyderabad,IT,Male,2024
+51096,ST,VNRVJIET Hyderabad,IT,Female,2024
+52317,BC-D,VNRVJIET Hyderabad,IT,Male,2025
+27134,BC-E,VNRVJIET Hyderabad,IT,Male,2025
+39648,OC,VNRVJIET Hyderabad,IT,Male,2025
+17043,SC,VNRVJIET Hyderabad,IT,Female,2025
+42875,SC,VNRVJIET Hyderabad,IT,Male,2025
+11102,ST,VNRVJIET Hyderabad,IT,Female,2025
+43818,BC-A,VNRVJIET Hyderabad,MECH,Female,2022
+54339,BC-A,VNRVJIET Hyderabad,MECH,Male,2022
+14924,OC,VNRVJIET Hyderabad,MECH,Female,2022
+29467,OC,VNRVJIET Hyderabad,MECH,Female,2022
+34377,SC,VNRVJIET Hyderabad,MECH,Female,2022
+48138,SC,VNRVJIET Hyderabad,MECH,Male,2022
+12952,BC-A,VNRVJIET Hyderabad,MECH,Male,2023
+3296,BC-B,VNRVJIET Hyderabad,MECH,Male,2023
+42588,BC-E,VNRVJIET Hyderabad,MECH,Female,2023
+52963,BC-E,VNRVJIET Hyderabad,MECH,Female,2023
+57830,EWS,VNRVJIET Hyderabad,MECH,Male,2023
+26080,OC,VNRVJIET Hyderabad,MECH,Male,2023
+46787,BC-A,VNRVJIET Hyderabad,MECH,Male,2024
+9355,BC-B,VNRVJIET Hyderabad,MECH,Male,2024
+57509,BC-D,VNRVJIET Hyderabad,MECH,Male,2024
+6291,EWS,VNRVJIET Hyderabad,MECH,Male,2024
+54019,EWS,VNRVJIET Hyderabad,MECH,Female,2024
+7560,BC-A,VNRVJIET Hyderabad,MECH,Male,2025
+17337,BC-C,VNRVJIET Hyderabad,MECH,Female,2025
+36765,BC-C,VNRVJIET Hyderabad,MECH,Male,2025
+12886,SC,VNRVJIET Hyderabad,MECH,Female,2025
+58985,SC,VNRVJIET Hyderabad,MECH,Female,2025
+3762,BC-A,Vasavi Engineering College,AIML,Male,2022
+4225,BC-A,Vasavi Engineering College,AIML,Female,2022
+6481,BC-A,Vasavi Engineering College,AIML,Female,2022
+20911,BC-B,Vasavi Engineering College,AIML,Male,2022
+4975,BC-D,Vasavi Engineering College,AIML,Male,2022
+44520,BC-E,Vasavi Engineering College,AIML,Female,2022
+37991,ST,Vasavi Engineering College,AIML,Male,2022
+11446,BC-A,Vasavi Engineering College,AIML,Female,2023
+29419,BC-C,Vasavi Engineering College,AIML,Female,2023
+8398,EWS,Vasavi Engineering College,AIML,Female,2023
+42247,EWS,Vasavi Engineering College,AIML,Female,2023
+58615,EWS,Vasavi Engineering College,AIML,Male,2023
+50210,SC,Vasavi Engineering College,AIML,Male,2023
+35058,ST,Vasavi Engineering College,AIML,Male,2023
+51693,BC-A,Vasavi Engineering College,AIML,Male,2024
+30290,BC-B,Vasavi Engineering College,AIML,Female,2024
+16636,BC-D,Vasavi Engineering College,AIML,Female,2024
+41944,BC-D,Vasavi Engineering College,AIML,Male,2024
+34950,BC-E,Vasavi Engineering College,AIML,Male,2024
+28456,EWS,Vasavi Engineering College,AIML,Male,2024
+16250,OC,Vasavi Engineering College,AIML,Male,2024
+38941,BC-A,Vasavi Engineering College,AIML,Male,2025
+23370,BC-B,Vasavi Engineering College,AIML,Male,2025
+44891,BC-C,Vasavi Engineering College,AIML,Female,2025
+54683,BC-E,Vasavi Engineering College,AIML,Male,2025
+11900,OC,Vasavi Engineering College,AIML,Female,2025
+14530,OC,Vasavi Engineering College,AIML,Female,2025
+8705,BC-C,Vasavi Engineering College,CIVIL,Male,2022
+41093,BC-C,Vasavi Engineering College,CIVIL,Male,2022
+43853,OC,Vasavi Engineering College,CIVIL,Female,2022
+9270,SC,Vasavi Engineering College,CIVIL,Male,2022
+30913,SC,Vasavi Engineering College,CIVIL,Male,2022
+2286,BC-B,Vasavi Engineering College,CIVIL,Male,2023
+18555,BC-B,Vasavi Engineering College,CIVIL,Male,2023
+11372,BC-E,Vasavi Engineering College,CIVIL,Male,2023
+35235,EWS,Vasavi Engineering College,CIVIL,Male,2023
+50628,EWS,Vasavi Engineering College,CIVIL,Female,2023
+37226,SC,Vasavi Engineering College,CIVIL,Male,2023
+53305,ST,Vasavi Engineering College,CIVIL,Male,2023
+12526,BC-B,Vasavi Engineering College,CIVIL,Male,2024
+37378,BC-D,Vasavi Engineering College,CIVIL,Female,2024
+1286,BC-E,Vasavi Engineering College,CIVIL,Male,2024
+8115,OC,Vasavi Engineering College,CIVIL,Male,2024
+40248,OC,Vasavi Engineering College,CIVIL,Female,2024
+25284,BC-A,Vasavi Engineering College,CIVIL,Female,2025
+58660,BC-A,Vasavi Engineering College,CIVIL,Female,2025
+32273,BC-B,Vasavi Engineering College,CIVIL,Female,2025
+53403,BC-B,Vasavi Engineering College,CIVIL,Female,2025
+46197,EWS,Vasavi Engineering College,CIVIL,Male,2025
+5562,OC,Vasavi Engineering College,CIVIL,Male,2025
+50821,SC,Vasavi Engineering College,CIVIL,Female,2025
+17961,BC-C,Vasavi Engineering College,CSE,Female,2022
+7314,BC-E,Vasavi Engineering College,CSE,Female,2022
+50471,OC,Vasavi Engineering College,CSE,Male,2022
+51935,OC,Vasavi Engineering College,CSE,Female,2022
+17024,SC,Vasavi Engineering College,CSE,Female,2022
+46920,SC,Vasavi Engineering College,CSE,Female,2022
+1519,BC-A,Vasavi Engineering College,CSE,Male,2023
+16297,BC-A,Vasavi Engineering College,CSE,Male,2023
+51305,BC-A,Vasavi Engineering College,CSE,Female,2023
+28977,BC-B,Vasavi Engineering College,CSE,Male,2023
+35443,BC-B,Vasavi Engineering College,CSE,Female,2023
+48896,BC-D,Vasavi Engineering College,CSE,Female,2023
+4081,BC-E,Vasavi Engineering College,CSE,Male,2023
+4205,BC-E,Vasavi Engineering College,CSE,Male,2023
+18368,BC-A,Vasavi Engineering College,CSE,Male,2024
+32308,BC-B,Vasavi Engineering College,CSE,Female,2024
+51109,BC-B,Vasavi Engineering College,CSE,Female,2024
+12256,EWS,Vasavi Engineering College,CSE,Male,2024
+16515,EWS,Vasavi Engineering College,CSE,Male,2024
+50553,EWS,Vasavi Engineering College,CSE,Female,2024
+27798,SC,Vasavi Engineering College,CSE,Female,2024
+47411,BC-B,Vasavi Engineering College,CSE,Female,2025
+56299,BC-C,Vasavi Engineering College,CSE,Female,2025
+44936,BC-E,Vasavi Engineering College,CSE,Female,2025
+56770,BC-E,Vasavi Engineering College,CSE,Male,2025
+31633,EWS,Vasavi Engineering College,CSE,Female,2025
+30390,OC,Vasavi Engineering College,CSE,Male,2025
+1389,BC-C,Vasavi Engineering College,CSM,Male,2022
+7169,BC-C,Vasavi Engineering College,CSM,Male,2022
+10828,BC-D,Vasavi Engineering College,CSM,Female,2022
+55606,BC-D,Vasavi Engineering College,CSM,Male,2022
+44987,BC-E,Vasavi Engineering College,CSM,Female,2022
+53252,OC,Vasavi Engineering College,CSM,Female,2022
+29051,SC,Vasavi Engineering College,CSM,Male,2022
+26222,BC-A,Vasavi Engineering College,CSM,Female,2023
+42194,BC-D,Vasavi Engineering College,CSM,Female,2023
+26063,BC-E,Vasavi Engineering College,CSM,Male,2023
+36526,BC-E,Vasavi Engineering College,CSM,Male,2023
+54058,EWS,Vasavi Engineering College,CSM,Female,2023
+30076,OC,Vasavi Engineering College,CSM,Female,2023
+40518,ST,Vasavi Engineering College,CSM,Male,2023
+12060,BC-B,Vasavi Engineering College,CSM,Female,2024
+19313,BC-C,Vasavi Engineering College,CSM,Male,2024
+23852,BC-C,Vasavi Engineering College,CSM,Male,2024
+52117,BC-C,Vasavi Engineering College,CSM,Male,2024
+32290,BC-D,Vasavi Engineering College,CSM,Female,2024
+52643,BC-D,Vasavi Engineering College,CSM,Female,2024
+58357,EWS,Vasavi Engineering College,CSM,Female,2024
+36681,BC-B,Vasavi Engineering College,CSM,Female,2025
+16899,BC-D,Vasavi Engineering College,CSM,Male,2025
+4386,BC-E,Vasavi Engineering College,CSM,Female,2025
+29467,BC-E,Vasavi Engineering College,CSM,Female,2025
+31167,EWS,Vasavi Engineering College,CSM,Female,2025
+50083,OC,Vasavi Engineering College,CSM,Male,2025
+54532,OC,Vasavi Engineering College,CSM,Female,2025
+15946,BC-B,Vasavi Engineering College,ECE,Male,2022
+14475,BC-C,Vasavi Engineering College,ECE,Male,2022
+43637,BC-C,Vasavi Engineering College,ECE,Female,2022
+28999,BC-D,Vasavi Engineering College,ECE,Male,2022
+37089,BC-E,Vasavi Engineering College,ECE,Male,2022
+26216,EWS,Vasavi Engineering College,ECE,Male,2022
+50848,EWS,Vasavi Engineering College,ECE,Female,2022
+2724,BC-A,Vasavi Engineering College,ECE,Female,2023
+54395,BC-A,Vasavi Engineering College,ECE,Female,2023
+2914,BC-C,Vasavi Engineering College,ECE,Male,2023
+50415,EWS,Vasavi Engineering College,ECE,Male,2023
+4291,ST,Vasavi Engineering College,ECE,Male,2023
+22482,BC-B,Vasavi Engineering College,ECE,Female,2024
+27300,BC-B,Vasavi Engineering College,ECE,Female,2024
+53943,BC-C,Vasavi Engineering College,ECE,Male,2024
+4481,EWS,Vasavi Engineering College,ECE,Male,2024
+6797,EWS,Vasavi Engineering College,ECE,Male,2024
+33841,EWS,Vasavi Engineering College,ECE,Male,2024
+1931,BC-A,Vasavi Engineering College,ECE,Male,2025
+16861,BC-A,Vasavi Engineering College,ECE,Female,2025
+10389,BC-C,Vasavi Engineering College,ECE,Male,2025
+14930,BC-C,Vasavi Engineering College,ECE,Male,2025
+4079,BC-D,Vasavi Engineering College,ECE,Male,2025
+29801,BC-D,Vasavi Engineering College,ECE,Female,2025
+37605,OC,Vasavi Engineering College,ECE,Male,2025
+57875,SC,Vasavi Engineering College,ECE,Male,2025
+15725,BC-B,Vasavi Engineering College,EEE,Female,2022
+19854,BC-B,Vasavi Engineering College,EEE,Male,2022
+58654,BC-B,Vasavi Engineering College,EEE,Female,2022
+35111,BC-D,Vasavi Engineering College,EEE,Female,2022
+51671,BC-D,Vasavi Engineering College,EEE,Male,2022
+17779,SC,Vasavi Engineering College,EEE,Male,2022
+20985,SC,Vasavi Engineering College,EEE,Male,2022
+37561,SC,Vasavi Engineering College,EEE,Female,2022
+21318,BC-A,Vasavi Engineering College,EEE,Female,2023
+23677,OC,Vasavi Engineering College,EEE,Male,2023
+25374,OC,Vasavi Engineering College,EEE,Female,2023
+54071,SC,Vasavi Engineering College,EEE,Male,2023
+3023,ST,Vasavi Engineering College,EEE,Female,2023
+56576,BC-B,Vasavi Engineering College,EEE,Male,2024
+25407,BC-D,Vasavi Engineering College,EEE,Female,2024
+12171,BC-E,Vasavi Engineering College,EEE,Male,2024
+15998,BC-E,Vasavi Engineering College,EEE,Male,2024
+59347,OC,Vasavi Engineering College,EEE,Male,2024
+3523,BC-D,Vasavi Engineering College,EEE,Male,2025
+9350,BC-D,Vasavi Engineering College,EEE,Female,2025
+25034,BC-D,Vasavi Engineering College,EEE,Male,2025
+24497,BC-E,Vasavi Engineering College,EEE,Male,2025
+59034,BC-E,Vasavi Engineering College,EEE,Female,2025
+35971,SC,Vasavi Engineering College,EEE,Male,2025
+13817,BC-B,Vasavi Engineering College,IT,Female,2022
+17132,BC-B,Vasavi Engineering College,IT,Female,2022
+58872,BC-C,Vasavi Engineering College,IT,Male,2022
+6844,BC-D,Vasavi Engineering College,IT,Male,2022
+28450,BC-D,Vasavi Engineering College,IT,Female,2022
+54498,BC-D,Vasavi Engineering College,IT,Male,2022
+43701,BC-E,Vasavi Engineering College,IT,Female,2022
+17483,ST,Vasavi Engineering College,IT,Female,2022
+47354,ST,Vasavi Engineering College,IT,Female,2022
+57746,BC-A,Vasavi Engineering College,IT,Male,2023
+51546,BC-B,Vasavi Engineering College,IT,Female,2023
+18225,BC-C,Vasavi Engineering College,IT,Female,2023
+43913,BC-D,Vasavi Engineering College,IT,Male,2023
+5638,BC-E,Vasavi Engineering College,IT,Male,2023
+17156,OC,Vasavi Engineering College,IT,Female,2023
+18194,BC-B,Vasavi Engineering College,IT,Female,2024
+30887,BC-D,Vasavi Engineering College,IT,Female,2024
+39382,EWS,Vasavi Engineering College,IT,Male,2024
+20754,OC,Vasavi Engineering College,IT,Female,2024
+45278,SC,Vasavi Engineering College,IT,Female,2024
+29031,ST,Vasavi Engineering College,IT,Female,2024
+53126,BC-B,Vasavi Engineering College,IT,Male,2025
+13888,BC-E,Vasavi Engineering College,IT,Male,2025
+20519,BC-E,Vasavi Engineering College,IT,Female,2025
+10264,EWS,Vasavi Engineering College,IT,Male,2025
+13760,OC,Vasavi Engineering College,IT,Female,2025
+33493,ST,Vasavi Engineering College,IT,Male,2025
+37543,ST,Vasavi Engineering College,IT,Male,2025
+59677,BC-A,Vasavi Engineering College,MECH,Female,2022
+3507,BC-B,Vasavi Engineering College,MECH,Male,2022
+20254,BC-C,Vasavi Engineering College,MECH,Female,2022
+58142,BC-D,Vasavi Engineering College,MECH,Female,2022
+28373,BC-E,Vasavi Engineering College,MECH,Female,2022
+24844,EWS,Vasavi Engineering College,MECH,Male,2022
+46943,EWS,Vasavi Engineering College,MECH,Female,2022
+58034,SC,Vasavi Engineering College,MECH,Female,2022
+4906,BC-A,Vasavi Engineering College,MECH,Male,2023
+19241,BC-B,Vasavi Engineering College,MECH,Female,2023
+51279,BC-B,Vasavi Engineering College,MECH,Female,2023
+1918,BC-C,Vasavi Engineering College,MECH,Female,2023
+52202,BC-C,Vasavi Engineering College,MECH,Female,2023
+32102,ST,Vasavi Engineering College,MECH,Female,2023
+35895,BC-A,Vasavi Engineering College,MECH,Male,2024
+9917,BC-B,Vasavi Engineering College,MECH,Female,2024
+19919,BC-E,Vasavi Engineering College,MECH,Male,2024
+24038,BC-E,Vasavi Engineering College,MECH,Female,2024
+37343,BC-E,Vasavi Engineering College,MECH,Female,2024
+39121,BC-E,Vasavi Engineering College,MECH,Male,2024
+55246,EWS,Vasavi Engineering College,MECH,Female,2024
+55707,SC,Vasavi Engineering College,MECH,Female,2024
+11480,ST,Vasavi Engineering College,MECH,Male,2024
+1263,BC-C,Vasavi Engineering College,MECH,Male,2025
+19491,BC-C,Vasavi Engineering College,MECH,Male,2025
+24653,BC-C,Vasavi Engineering College,MECH,Female,2025
+52569,BC-D,Vasavi Engineering College,MECH,Female,2025
+56904,BC-D,Vasavi Engineering College,MECH,Female,2025
+4503,BC-E,Vasavi Engineering College,MECH,Male,2025

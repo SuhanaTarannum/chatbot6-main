@@ -1,0 +1,177 @@
+/* =========================
+   PAGE BACKGROUND (MATCH DASHBOARD THEME)
+========================= */
+.profile-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+
+  /* soft blue corner glow */
+  background:
+    radial-gradient(circle at top left,
+      #48bfe3 0%,
+      rgba(72,191,227,0.25) 35%,
+      transparent 70%
+    ),
+    radial-gradient(circle at bottom right,
+      #4ea8de 0%,
+      rgba(78,168,222,0.25) 35%,
+      transparent 70%
+    ),
+    linear-gradient(135deg, #f8fbff, #eef6ff);
+}
+
+/* =========================
+   GLASS PROFILE CARD
+========================= */
+.profile-box {
+  width: 450px;
+  padding: 40px 30px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(78,168,222,0.25);
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(78,168,222,0.15);
+
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* =========================
+   TITLE + SUBTITLE
+========================= */
+.profile-box h2 {
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #475569;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   INPUT FIELDS (GLASS STYLE)
+========================= */
+.input-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 14px;
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(78,168,222,0.25);
+
+  font-size: 15px;
+  color: #0f172a;
+
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: #48bfe3;
+  box-shadow: 0 0 12px rgba(72,191,227,0.3);
+  outline: none;
+}
+
+/* =========================
+   BUTTON (GLASS BLUE)
+========================= */
+.profile-btn {
+  width: 100%;
+  padding: 14px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(78,168,222,0.25);
+
+  background: rgba(78,168,222,0.18);
+  backdrop-filter: blur(14px);
+
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.profile-btn:hover {
+  transform: translateY(-2px);
+  background: rgba(78,168,222,0.28);
+  box-shadow: 0 10px 20px rgba(72,191,227,0.2);
+}
+
+/* =========================
+   SUGGESTIONS SECTION
+========================= */
+.suggestions-container {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.suggestions-container h3 {
+  color: #0f172a;
+  margin-bottom: 15px;
+}
+
+.suggestions-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* glass suggestion cards */
+.suggestion-card {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px);
+
+  padding: 15px 12px;
+  border-radius: 12px;
+
+  border: 1px solid rgba(78,168,222,0.2);
+
+  font-size: 14px;
+  color: #1f2937;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media screen and (max-width: 500px) {
+  .profile-box {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
